@@ -1,0 +1,133 @@
+# PELAJARIN — Panduan desain UI
+
+Gunakan aturan ini untuk setiap UI baru atau perubahan visual. Sebelum mengubah
+antarmuka, periksa komponen dan token yang sudah ada di `src/styles/global.css`
+serta pertahankan alur, konten, dan perilaku produk. Jika aturan berikut
+bertabrakan dengan kebutuhan aksesibilitas atau fungsi, utamakan aksesibilitas
+dan fungsi tanpa mengubah identitas PELAJARIN.
+
+Prinsip ini dirangkum dari `.references/hallmark/skills/hallmark/references/`
+dan `.references/impeccable/.cursor/skills/impeccable/reference/`.
+
+## Identitas PELAJARIN
+
+- Pertahankan Navy `#0F1E36` sebagai warna utama dan Teal `#149B8E` sebagai
+  aksen brand. Jangan mengganti keduanya dengan palet generik.
+- Gunakan teal sebagai sinyal terarah untuk aksi utama, progres, fokus, atau
+  status; bukan sebagai warna dekoratif di setiap permukaan. Pastikan pasangan
+  warna teks dan latar memenuhi kontras WCAG AA.
+- Turunkan warna permukaan, border, dan teks sekunder dari palet brand dengan
+  tint yang tenang. Jangan memakai abu-abu netral di atas permukaan berwarna
+  jika kontrasnya tidak memadai.
+- Pertahankan keluarga font proyek (DM Sans untuk teks dan Manrope untuk
+  heading/wordmark) kecuali ada alasan produk yang jelas dan perubahan disetujui.
+  Jangan memuat keluarga atau bobot font yang tidak digunakan.
+- Hormati preferensi ukuran teks pengguna (`--ui-font-scale`) dan tema terang/
+  gelap. Jangan mengunci ukuran, zoom, atau skala teks agar tidak dapat diakses.
+
+## Tipografi dan hierarki
+
+- Gunakan skala peran yang konsisten; ukuran berikut adalah ukuran dasar sebelum
+  dikalikan `--ui-font-scale` dan boleh menyesuaikan secara responsif:
+
+  | Peran | Ukuran dasar | Bobot | Line-height |
+  | --- | ---: | ---: | ---: |
+  | Judul halaman (H1) | 32–44 px | 700 | 1.10–1.20 |
+  | Judul bagian (H2) | 24–32 px | 600–700 | 1.15–1.25 |
+  | Judul kartu/entitas (H3) | 18–22 px | 600–700 | 1.20–1.30 |
+  | Isi utama | 16–18 px | 400 | 1.50–1.70 |
+  | Isi sekunder | 14–15 px | 400–500 | 1.40–1.60 |
+  | Label dan metadata | 13–14 px | 500–600 | 1.30–1.45 |
+
+- Isi utama tidak boleh lebih kecil dari 16 px. Metadata kecil hanya untuk
+  informasi tambahan yang tidak penting untuk menyelesaikan tugas; jangan
+  gunakan teks 8–12 px sebagai pola visual.
+- Tunjukkan hierarki melalui perbedaan ukuran, bobot, dan jarak yang jelas,
+  bukan dengan menebalkan atau mewarnai semua teks. Batasi bobot yang dipakai
+  pada satu layar dan pertahankan peran yang sama antarhalaman.
+- Batasi lebar paragraf agar nyaman dibaca (sekitar 45–75 karakter per baris).
+  Gunakan pembungkusan heading yang seimbang dan hindari pemenggalan manual
+  yang rusak pada layar sempit.
+- Gunakan sentence case untuk label, navigasi, dan metadata; hindari huruf
+  kapital berjarak lebar sebagai eyebrow/kicker dekoratif. Jangan gunakan
+  monospace kecuali untuk kode, data, atau ukuran yang memang membutuhkannya.
+- Pastikan angka yang dibandingkan sejajar (tabular numerals bila tersedia),
+  dan semua ukuran teks tetap berfungsi pada zoom serta lokalisasi yang lebih
+  panjang.
+
+## Layout, grid, dan whitespace
+
+- Pertahankan kontainer utama yang terpusat dan terbatas lebarnya (basis proyek
+  saat ini 1120 px). Gunakan gutter responsif: sekitar 16–24 px di ponsel dan
+  24–32 px pada layar lebih lebar. Jangan biarkan konten melebar tanpa batas.
+- Susun layout dengan grid untuk struktur halaman dan flex untuk kelompok
+  kontrol/isi komponen. Sejajarkan tepi konten, judul, dan navigasi; gunakan
+  `minmax(0, 1fr)` dan `min-width: 0` agar teks panjang tidak memaksa overflow.
+- Ikuti skala spasi berbasis 4 px: 4, 8, 12, 16, 24, 32, 40, 48, 64, dan
+  80 px. Utamakan `gap` untuk jarak antar-sibling; gunakan margin untuk
+  memisahkan alur, bukan menambal layout. Hindari nilai acak bila token/step
+  skala sudah mencukupi.
+- Buat ritme dengan kontras: 8–12 px untuk elemen yang berhubungan erat,
+  16–24 px untuk isi satu kelompok, 24–40 px antar-kelompok, dan 48–80 px
+  antarbagian sesuai kepadatan layar. Jangan memberi jarak seragam pada semua
+  elemen atau menambah ruang kosong tanpa tujuan.
+- Kelompokkan berdasarkan makna dan kedekatan sebelum menambahkan kotak,
+  border, atau dekorasi. Bedakan kelompok dengan whitespace, hairline tipis,
+  atau permukaan tint; jangan membungkus setiap elemen menjadi kartu.
+- Gunakan kartu hanya untuk entitas atau tugas yang memang berdiri sendiri.
+  Kartu harus punya isi dan prioritas yang jelas, padding proporsional
+  (umumnya 20–28 px pada layar lebar, 16–20 px pada ponsel), dan tidak boleh
+  menjadi kartu di dalam kartu. Jangan samakan tinggi kartu secara paksa jika
+  kontennya berbeda.
+- Buat grid adaptif terhadap ruang dan isi: kolom dapat menyusut/menumpuk,
+  urutan baca dan urutan fokus tetap logis, tanpa kolom kosong atau baris
+  yatim. Jangan mempertahankan layout desktop yang membuat layar ponsel sesak.
+- Gunakan radius secara terukur: sekitar 10–16 px untuk kartu/panel dan radius
+  lebih kecil untuk kontrol. Radius pill hanya untuk chip atau kontrol yang
+  memang berbentuk pill; jangan membulatkan semua permukaan dengan nilai sama.
+- Gunakan border atau shadow untuk menandai elevasi, bukan keduanya sekaligus.
+  Shadow harus halus, netral/selaras palet, dan menjelaskan kedalaman nyata;
+  preferensikan whitespace dan hairline sebelum elevasi.
+
+## Larangan keras: anti-"AI slop"
+
+- Jangan menambahkan mesh gradient mencolok, gradient dekoratif yang memenuhi
+  layar, gradient teks, atau kombinasi ungu-biru generik. Hindari gradient
+  latar dekoratif; gunakan permukaan solid/tint. Gradient hanya boleh menjadi
+  bagian aset/visual bermakna yang memang dibutuhkan produk.
+- Jangan memakai glassmorphism, blur, atau transparansi sebagai dekorasi.
+  Efek kaca hanya boleh dipakai bila menyampaikan lapisan/interaksi yang nyata
+  dan tetap mudah dibaca.
+- Jangan memakai drop-shadow tebal, hard-offset, glow, atau halo berwarna untuk
+  membuat tombol/kartu terlihat "pop". Jangan menggunakan shadow tanpa fungsi
+  hierarki.
+- Jangan memberi border-radius berlebihan atau bentuk pill pada semua tombol,
+  kartu, input, dan panel.
+- Jangan menambahkan ornamen tanpa fungsi: blob, lingkaran/orbit acak, sparkles,
+  garis dekoratif, pattern, ilustrasi abstrak, ikon tile generik, atau animasi
+  yang tidak membantu orientasi maupun tugas belajar.
+- Jangan gunakan emoji atau karakter Unicode acak sebagai ikon antarmuka.
+  Gunakan sistem ikon proyek atau SVG yang konsisten; simbol dalam materi
+  pembelajaran boleh dipertahankan bila memang merupakan konten.
+- Jangan membuat setiap bagian menjadi pola berulang "ikon + judul + paragraf"
+  dalam kartu yang seragam. Hindari kartu bersarang, KPI/angka besar palsu,
+  statistik tanpa sumber, testimoni/logo palsu, progress ring dekoratif, dan
+  elemen yang menyerupai fitur tetapi tidak berfungsi.
+- Jangan menambahkan eyebrow/kicker dekoratif, label kapital berjarak, nomor
+  bagian semu, titik status dekoratif, atau panah yang ditempelkan ke label
+  tautan tanpa tujuan. Label harus menyampaikan informasi atau dihilangkan.
+- Jangan menengahkan semua judul dan konten secara otomatis. Hindari layout
+  dashboard/template generik; pilih komposisi sesuai prioritas dan konteks
+  aktivitas belajar.
+- Jangan menambahkan gerakan berulang, parallax, auto-rotasi, atau animasi
+  seragam pada setiap elemen. Animasi harus singkat dan fungsional, tidak
+  menghalangi konten, serta menghormati `prefers-reduced-motion`.
+
+## Pemeriksaan sebelum selesai
+
+- Periksa tampilan pada ponsel dan desktop, termasuk teks panjang, keadaan
+  kosong, fokus keyboard, dan skala teks besar.
+- Pastikan kontras, hierarki, urutan baca, jarak, dan affordance interaktif
+  jelas. Pertahankan akses keyboard dan indikator `:focus-visible`.
+- Jika sebuah elemen hanya bersifat dekoratif, tanyakan apakah ia memperjelas
+  tugas atau identitas PELAJARIN. Hapus jika tidak.

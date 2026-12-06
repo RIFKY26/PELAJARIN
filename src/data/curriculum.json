@@ -1,0 +1,2123 @@
+[
+  {
+    "id": "matematika-smp",
+    "title": "Matematika",
+    "level": "SMP",
+    "description": "Bilangan dan aljabar untuk membangun cara berpikir matematis.",
+    "units": [
+      {
+        "id": "persamaan-linear",
+        "title": "Persamaan Linear Satu Variabel",
+        "description": "Memahami variabel, kesetaraan, dan langkah menyelesaikan persamaan.",
+        "lessons": [
+          {
+            "id": "mengenal-persamaan-linear",
+            "title": "Mengenal Persamaan Linear",
+            "estimatedMinutes": 8,
+            "sections": [
+              {
+                "heading": "Apa itu persamaan?",
+                "body": "Persamaan adalah kalimat matematika yang menyatakan dua bentuk bernilai sama. Tanda sama dengan (=) menjaga keseimbangan kedua ruas. Bayangkan timbangan: jika kedua sisinya seimbang, menambahkan atau mengambil jumlah yang sama dari kedua sisi akan tetap menjaga keseimbangan."
+              },
+              {
+                "heading": "Variabel dan koefisien",
+                "body": "Pada 3x + 2 = 11, x adalah variabel, 3 adalah koefisien, dan 2 adalah konstanta. Nilai x yang membuat pernyataan itu benar disebut penyelesaian. Untuk memeriksanya, substitusikan x = 3: 3(3) + 2 = 11, sehingga kedua ruas memang sama."
+              },
+              {
+                "heading": "Persamaan dan kalimat sehari-hari",
+                "body": "Misalnya harga satu buku adalah x rupiah. Jika dua buku dan ongkos bungkus Rp2.000 berjumlah Rp12.000, situasinya dapat ditulis 2x + 2.000 = 12.000. Variabel membantu mengubah informasi yang belum diketahui menjadi bentuk yang dapat dihitung."
+              }
+            ],
+            "keyTakeaways": [
+              "Persamaan memiliki dua ruas yang nilainya setara.",
+              "Variabel mewakili nilai yang belum diketahui.",
+              "Operasi yang sama pada kedua ruas menjaga kesetaraan."
+            ],
+            "questions": [
+              {
+                "id": "mengenal-persamaan-q1",
+                "type": "multiple-choice",
+                "prompt": "Pada persamaan 4x + 3 = 15, manakah variabelnya?",
+                "choices": [
+                  "4",
+                  "x",
+                  "3",
+                  "15"
+                ],
+                "answer": "x",
+                "explanation": "x adalah lambang untuk nilai yang belum diketahui."
+              },
+              {
+                "id": "mengenal-persamaan-q2",
+                "type": "short-answer",
+                "prompt": "Jika x + 5 = 12, berapakah nilai x?",
+                "answer": "7",
+                "explanation": "Kurangi kedua ruas dengan 5: x = 12 - 5 = 7."
+              },
+              {
+                "id": "mengenal-persamaan-q3",
+                "type": "multiple-choice",
+                "prompt": "Pada bentuk 5y - 8 = 17, bilangan manakah yang menjadi konstanta?",
+                "choices": [
+                  "5",
+                  "y",
+                  "-8",
+                  "17"
+                ],
+                "answer": "-8",
+                "explanation": "Konstanta adalah bilangan yang tidak memuat variabel. Pada ruas kiri, konstanta yang berdiri sendiri adalah -8."
+              },
+              {
+                "id": "mengenal-persamaan-q4",
+                "type": "short-answer",
+                "prompt": "Apakah x = 4 merupakan penyelesaian dari 2x + 1 = 9? Jawab ya atau tidak.",
+                "answer": "ya",
+                "explanation": "Substitusi x = 4 menghasilkan 2(4) + 1 = 9, sama dengan ruas kanan. Jadi jawabannya ya."
+              }
+            ]
+          },
+          {
+            "id": "menyelesaikan-persamaan",
+            "title": "Menyelesaikan Persamaan",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Isolasi variabel",
+                "body": "Tujuan penyelesaian adalah membuat variabel berdiri sendiri. Gunakan operasi kebalikan: pengurangan untuk membatalkan penjumlahan, penjumlahan untuk membatalkan pengurangan, pembagian untuk membatalkan perkalian, dan perkalian untuk membatalkan pembagian."
+              },
+              {
+                "heading": "Contoh langkah demi langkah",
+                "body": "Untuk 2x + 4 = 14, kurangi kedua ruas dengan 4 sehingga 2x = 10. Bagi kedua ruas dengan 2, maka x = 5. Periksa dengan mengganti x: 2(5) + 4 = 14. Urutan operasi kebalikan dilakukan dari bagian yang paling jauh dari variabel."
+              },
+              {
+                "heading": "Jika variabel berada di kedua ruas",
+                "body": "Pada 5x + 2 = 3x + 10, kurangi kedua ruas dengan 3x sehingga 2x + 2 = 10. Kurangi 2, lalu bagi 2: x = 4. Memindahkan suku sebenarnya merupakan cara singkat untuk melakukan operasi yang sama pada kedua ruas."
+              }
+            ],
+            "keyTakeaways": [
+              "Lakukan operasi yang sama pada kedua ruas.",
+              "Gunakan operasi kebalikan untuk mengisolasi variabel.",
+              "Substitusikan kembali jawaban untuk memeriksa hasil."
+            ],
+            "questions": [
+              {
+                "id": "menyelesaikan-persamaan-q1",
+                "type": "multiple-choice",
+                "prompt": "Berapakah penyelesaian dari 3x - 6 = 9?",
+                "choices": [
+                  "3",
+                  "5",
+                  "9",
+                  "15"
+                ],
+                "answer": "5",
+                "explanation": "Tambahkan 6 pada kedua ruas: 3x = 15. Bagi 3, sehingga x = 5."
+              },
+              {
+                "id": "menyelesaikan-persamaan-q2",
+                "type": "short-answer",
+                "prompt": "Tentukan x jika 2x + 4 = 18.",
+                "answer": "7",
+                "explanation": "Kurangi 4: 2x = 14. Bagi 2: x = 7."
+              },
+              {
+                "id": "menyelesaikan-persamaan-q3",
+                "type": "multiple-choice",
+                "prompt": "Apa langkah pertama yang tepat untuk menyelesaikan 4x - 3 = 13?",
+                "choices": [
+                  "Kurangi 3 dari kedua ruas",
+                  "Tambahkan 3 pada kedua ruas",
+                  "Bagi kedua ruas dengan 4",
+                  "Kalikan kedua ruas dengan 4"
+                ],
+                "answer": "Tambahkan 3 pada kedua ruas",
+                "explanation": "Tambahkan 3 pada kedua ruas untuk membatalkan -3. Hasilnya 4x = 16, lalu x = 4."
+              },
+              {
+                "id": "menyelesaikan-persamaan-q4",
+                "type": "short-answer",
+                "prompt": "Tentukan x jika 5x + 2 = 3x + 10.",
+                "answer": "4",
+                "explanation": "Kurangi 3x dari kedua ruas: 2x + 2 = 10. Kurangi 2: 2x = 8. Bagi 2: x = 4."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bilangan-pecahan",
+        "title": "Bilangan dan Pecahan",
+        "description": "Menghitung bilangan bulat dan pecahan dengan memahami tanda serta nilai yang setara.",
+        "lessons": [
+          {
+            "id": "operasi-bilangan-bulat-pecahan",
+            "title": "Operasi Bilangan Bulat dan Pecahan",
+            "estimatedMinutes": 12,
+            "sections": [
+              {
+                "heading": "Aturan tanda pada bilangan bulat",
+                "body": "Pada penjumlahan bilangan bertanda sama, jumlahkan nilainya dan pertahankan tandanya, misalnya -4 + (-3) = -7. Jika tandanya berbeda, kurangkan nilai mutlaknya dan gunakan tanda bilangan dengan nilai mutlak lebih besar: -8 + 5 = -3. Pengurangan dapat diubah menjadi penjumlahan lawannya, contohnya 6 - (-2) = 6 + 2 = 8."
+              },
+              {
+                "heading": "Perkalian dan pembagian bertanda",
+                "body": "Dua bilangan dengan tanda sama menghasilkan hasil positif, sedangkan tanda berbeda menghasilkan hasil negatif. Contoh: (-3)(4) = -12 dan (-18) : (-6) = 3. Aturan ini berlaku untuk perkalian maupun pembagian."
+              },
+              {
+                "heading": "Menjumlahkan dan mengurangkan pecahan",
+                "body": "Penyebut menunjukkan ukuran bagian, jadi pecahan perlu memiliki penyebut sama sebelum dijumlahkan. Untuk 1/3 + 1/4, penyebut bersama terkecil adalah 12: 4/12 + 3/12 = 7/12. Pada pengurangan, samakan penyebut dengan cara yang sama lalu sederhanakan hasilnya jika memungkinkan."
+              },
+              {
+                "heading": "Perkalian dan pembagian pecahan",
+                "body": "Kalikan pembilang dengan pembilang dan penyebut dengan penyebut. Contoh 2/3 × 3/5 = 6/15 = 2/5. Untuk pembagian, kalikan pecahan pertama dengan kebalikan pecahan kedua: 2/3 : 4/5 = 2/3 × 5/4 = 5/6."
+              }
+            ],
+            "keyTakeaways": [
+              "Pengurangan dapat ditulis sebagai penjumlahan lawan bilangan.",
+              "Tanda hasil kali atau bagi positif jika tanda kedua bilangan sama.",
+              "Samakan penyebut sebelum menjumlahkan atau mengurangkan pecahan.",
+              "Pembagian pecahan dilakukan dengan mengalikan kebalikan pembaginya."
+            ],
+            "questions": [
+              {
+                "id": "operasi-bilangan-q1",
+                "type": "multiple-choice",
+                "prompt": "Hasil dari -8 + 5 adalah ...",
+                "choices": [
+                  "-13",
+                  "-3",
+                  "3",
+                  "13"
+                ],
+                "answer": "-3",
+                "explanation": "Tandanya berbeda, jadi kurangkan 8 - 5 = 3 dan gunakan tanda bilangan dengan nilai mutlak lebih besar, yaitu -8. Hasilnya -3."
+              },
+              {
+                "id": "operasi-bilangan-q2",
+                "type": "short-answer",
+                "prompt": "Hitung 6 - (-4).",
+                "answer": "10",
+                "explanation": "Mengurangi bilangan negatif sama dengan menambahkan lawannya: 6 - (-4) = 6 + 4 = 10."
+              },
+              {
+                "id": "operasi-bilangan-q3",
+                "type": "multiple-choice",
+                "prompt": "Berapakah hasil 1/3 + 1/6?",
+                "choices": [
+                  "2/9",
+                  "1/2",
+                  "2/6",
+                  "1/9"
+                ],
+                "answer": "1/2",
+                "explanation": "Ubah 1/3 menjadi 2/6. Maka 2/6 + 1/6 = 3/6 = 1/2."
+              },
+              {
+                "id": "operasi-bilangan-q4",
+                "type": "short-answer",
+                "prompt": "Hitung 2/3 × 3/5 dan sederhanakan.",
+                "answer": "2/5",
+                "explanation": "Kalikan pembilang dan penyebut: 2 × 3 / (3 × 5) = 6/15. Sederhanakan dengan membagi 3, hasilnya 2/5."
+              }
+            ]
+          },
+          {
+            "id": "perbandingan-senilai",
+            "title": "Perbandingan Senilai",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Apa itu perbandingan senilai?",
+                "body": "Dua besaran berbanding senilai jika salah satunya bertambah dengan faktor tertentu, besaran lainnya bertambah dengan faktor yang sama. Contoh: semakin banyak buku identik yang dibeli, semakin besar total harganya. Rasio antara kedua besaran tetap."
+              },
+              {
+                "heading": "Menentukan nilai yang belum diketahui",
+                "body": "Jika 3 buku berharga Rp18.000, harga satu buku adalah Rp18.000 ÷ 3 = Rp6.000. Maka 5 buku berharga 5 × Rp6.000 = Rp30.000. Cara lain adalah menggunakan rasio: 3/18.000 = 5/x, lalu mencari x."
+              },
+              {
+                "heading": "Skala pada peta dan gambar",
+                "body": "Skala 1 : 100.000 berarti 1 cm pada peta mewakili 100.000 cm atau 1 km sebenarnya. Jarak 4,5 cm pada peta berarti 4,5 km di lapangan. Pastikan satuan diubah dengan benar sebelum membandingkan."
+              },
+              {
+                "heading": "Mengenali konteks",
+                "body": "Perbandingan senilai berlaku jika laju atau rasio tetap, misalnya harga per barang dengan harga satuan tetap. Tidak semua pasangan besaran senilai: bertambahnya jumlah pekerja, misalnya, dapat mengurangi waktu yang diperlukan untuk tugas yang sama."
+              }
+            ],
+            "keyTakeaways": [
+              "Pada perbandingan senilai, rasio kedua besaran tetap.",
+              "Gunakan harga atau nilai per satu satuan untuk menghitung nilai lain.",
+              "Periksa satuan sebelum menyusun perbandingan.",
+              "Pastikan hubungan dalam konteks memang senilai."
+            ],
+            "questions": [
+              {
+                "id": "perbandingan-senilai-q1",
+                "type": "multiple-choice",
+                "prompt": "Jika 4 pensil berharga Rp12.000, berapa harga 7 pensil dengan harga satuan sama?",
+                "choices": [
+                  "Rp18.000",
+                  "Rp21.000",
+                  "Rp24.000",
+                  "Rp28.000"
+                ],
+                "answer": "Rp21.000",
+                "explanation": "Harga satu pensil Rp12.000 ÷ 4 = Rp3.000. Harga 7 pensil adalah 7 × Rp3.000 = Rp21.000."
+              },
+              {
+                "id": "perbandingan-senilai-q2",
+                "type": "short-answer",
+                "prompt": "Sebuah kendaraan menghabiskan 6 liter bensin untuk menempuh 72 km. Dengan pemakaian tetap, berapa kilometer jarak yang ditempuh dengan 10 liter?",
+                "answer": "120 km",
+                "explanation": "Jarak per liter = 72 ÷ 6 = 12 km. Dengan 10 liter, jaraknya 10 × 12 = 120 km."
+              },
+              {
+                "id": "perbandingan-senilai-q3",
+                "type": "multiple-choice",
+                "prompt": "Pada peta berskala 1 : 200.000, jarak dua kota adalah 3 cm. Berapa jarak sebenarnya?",
+                "choices": [
+                  "3 km",
+                  "6 km",
+                  "20 km",
+                  "60 km"
+                ],
+                "answer": "6 km",
+                "explanation": "1 cm mewakili 200.000 cm. Jadi 3 cm mewakili 600.000 cm = 6.000 m = 6 km."
+              },
+              {
+                "id": "perbandingan-senilai-q4",
+                "type": "short-answer",
+                "prompt": "Resep untuk 4 porsi memakai 300 gram tepung. Berapa gram tepung untuk 6 porsi dengan perbandingan yang sama?",
+                "answer": "450 gram",
+                "explanation": "Untuk 1 porsi diperlukan 300 ÷ 4 = 75 gram. Untuk 6 porsi diperlukan 6 × 75 = 450 gram."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geometri-datar",
+        "title": "Geometri Datar",
+        "description": "Menghitung keliling dan luas bangun datar serta menerapkan Teorema Pythagoras.",
+        "lessons": [
+          {
+            "id": "keliling-dan-luas",
+            "title": "Keliling dan Luas Bangun Datar",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Keliling mengukur batas bangun",
+                "body": "Keliling adalah panjang seluruh sisi yang membatasi bangun. Persegi bersisi s memiliki keliling 4s, sedangkan persegi panjang dengan panjang p dan lebar l memiliki keliling 2p + 2l. Keliling menggunakan satuan panjang, seperti cm atau m."
+              },
+              {
+                "heading": "Luas mengukur daerah",
+                "body": "Luas menyatakan banyaknya daerah di dalam bangun dan ditulis dalam satuan persegi. Luas persegi panjang adalah p × l. Luas segitiga adalah 1/2 × alas × tinggi; tinggi harus tegak lurus terhadap alas yang dipilih."
+              },
+              {
+                "heading": "Contoh menghitung kebutuhan",
+                "body": "Taman berbentuk persegi panjang berukuran 8 m × 5 m. Kelilingnya 2(8 + 5) = 26 m, misalnya untuk panjang pagar. Luasnya 8 × 5 = 40 m², misalnya untuk menghitung kebutuhan rumput."
+              },
+              {
+                "heading": "Jangan tertukar satuan",
+                "body": "Keliling memakai satuan panjang, sedangkan luas memakai satuan persegi. Jika sisi dinyatakan dalam cm, luasnya dalam cm². Konversi 1 m² = 10.000 cm² karena 1 m² = 100 cm × 100 cm."
+              }
+            ],
+            "keyTakeaways": [
+              "Keliling adalah jumlah panjang sisi pembatas.",
+              "Luas persegi panjang = panjang × lebar.",
+              "Luas segitiga = setengah × alas × tinggi tegak lurus.",
+              "Luas menggunakan satuan persegi, berbeda dari satuan keliling."
+            ],
+            "questions": [
+              {
+                "id": "keliling-luas-q1",
+                "type": "multiple-choice",
+                "prompt": "Persegi panjang panjangnya 9 cm dan lebarnya 4 cm. Berapa kelilingnya?",
+                "choices": [
+                  "13 cm",
+                  "26 cm",
+                  "36 cm",
+                  "72 cm"
+                ],
+                "answer": "26 cm",
+                "explanation": "Keliling = 2 × (panjang + lebar) = 2 × (9 + 4) = 26 cm."
+              },
+              {
+                "id": "keliling-luas-q2",
+                "type": "short-answer",
+                "prompt": "Berapa luas segitiga dengan alas 10 cm dan tinggi tegak lurus 6 cm?",
+                "answer": "30 cm²",
+                "explanation": "Luas = 1/2 × alas × tinggi = 1/2 × 10 × 6 = 30 cm²."
+              },
+              {
+                "id": "keliling-luas-q3",
+                "type": "multiple-choice",
+                "prompt": "Luas persegi dengan sisi 7 cm adalah ...",
+                "choices": [
+                  "14 cm²",
+                  "28 cm²",
+                  "49 cm²",
+                  "49 cm"
+                ],
+                "answer": "49 cm²",
+                "explanation": "Luas persegi = sisi × sisi = 7 × 7 = 49 cm²."
+              },
+              {
+                "id": "keliling-luas-q4",
+                "type": "short-answer",
+                "prompt": "Sebuah persegi panjang berukuran 12 m × 5 m. Berapa luasnya?",
+                "answer": "60 m²",
+                "explanation": "Luas persegi panjang = panjang × lebar = 12 × 5 = 60 m²."
+              }
+            ]
+          },
+          {
+            "id": "teorema-pythagoras",
+            "title": "Teorema Pythagoras",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Hubungan sisi segitiga siku-siku",
+                "body": "Pada segitiga siku-siku, kuadrat sisi miring sama dengan jumlah kuadrat kedua sisi siku-sikunya. Jika sisi siku-siku adalah a dan b, serta sisi miring c, maka a² + b² = c². Sisi miring selalu berhadapan dengan sudut siku-siku dan merupakan sisi terpanjang."
+              },
+              {
+                "heading": "Contoh mencari sisi miring",
+                "body": "Segitiga siku-siku memiliki sisi 3 cm dan 4 cm. Maka c² = 3² + 4² = 9 + 16 = 25, sehingga c = 5 cm. Ambil akar positif karena panjang sisi tidak bernilai negatif."
+              },
+              {
+                "heading": "Mencari sisi siku-siku",
+                "body": "Jika sisi miring 13 cm dan salah satu sisi siku-siku 5 cm, sisi lainnya memenuhi b² = 13² - 5² = 169 - 25 = 144, sehingga b = 12 cm. Untuk mencari sisi siku-siku, kurangkan kuadrat sisi yang diketahui dari kuadrat sisi miring."
+              },
+              {
+                "heading": "Penerapan jarak",
+                "body": "Tangga sepanjang 5 m disandarkan pada dinding. Jika kaki tangga berjarak 3 m dari dinding, tinggi yang dicapai adalah √(5² - 3²) = √16 = 4 m. Gambarkan segitiga siku-sikunya dan tentukan sisi miring sebelum memilih rumus."
+              }
+            ],
+            "keyTakeaways": [
+              "Teorema Pythagoras hanya berlaku untuk segitiga siku-siku.",
+              "Sisi miring berhadapan dengan sudut siku-siku.",
+              "Gunakan a² + b² = c² untuk mencari sisi miring.",
+              "Periksa hasil dengan memasukkan kembali panjang sisi ke persamaan."
+            ],
+            "questions": [
+              {
+                "id": "pythagoras-q1",
+                "type": "multiple-choice",
+                "prompt": "Sisi siku-siku segitiga masing-masing 6 cm dan 8 cm. Panjang sisi miringnya adalah ...",
+                "choices": [
+                  "10 cm",
+                  "12 cm",
+                  "14 cm",
+                  "100 cm"
+                ],
+                "answer": "10 cm",
+                "explanation": "c² = 6² + 8² = 36 + 64 = 100, maka c = 10 cm."
+              },
+              {
+                "id": "pythagoras-q2",
+                "type": "short-answer",
+                "prompt": "Segitiga siku-siku memiliki sisi miring 13 cm dan satu sisi siku-siku 5 cm. Berapa panjang sisi siku-siku lainnya?",
+                "answer": "12 cm",
+                "explanation": "b² = 13² - 5² = 169 - 25 = 144, sehingga b = 12 cm."
+              },
+              {
+                "id": "pythagoras-q3",
+                "type": "multiple-choice",
+                "prompt": "Sisi manakah yang disebut sisi miring?",
+                "choices": [
+                  "Sisi terpendek",
+                  "Sisi yang berhadapan dengan sudut siku-siku",
+                  "Sisi yang selalu mendatar",
+                  "Sisi yang berdekatan dengan sudut terkecil"
+                ],
+                "answer": "Sisi yang berhadapan dengan sudut siku-siku",
+                "explanation": "Sisi miring berhadapan dengan sudut 90° dan merupakan sisi terpanjang pada segitiga siku-siku."
+              },
+              {
+                "id": "pythagoras-q4",
+                "type": "short-answer",
+                "prompt": "Berapa sisi miring segitiga siku-siku dengan sisi-sisi siku-siku 5 cm dan 12 cm?",
+                "answer": "13 cm",
+                "explanation": "c² = 5² + 12² = 25 + 144 = 169, maka c = 13 cm."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fisika-sma",
+    "title": "Fisika",
+    "level": "SMA",
+    "description": "Konsep gerak dan besaran untuk membaca gejala di sekitar kita.",
+    "units": [
+      {
+        "id": "gerak-lurus",
+        "title": "Gerak Lurus",
+        "description": "Mendeskripsikan posisi, perpindahan, kecepatan, dan percepatan.",
+        "lessons": [
+          {
+            "id": "posisi-dan-perpindahan",
+            "title": "Posisi dan Perpindahan",
+            "estimatedMinutes": 9,
+            "sections": [
+              {
+                "heading": "Posisi terhadap titik acuan",
+                "body": "Posisi menyatakan letak benda terhadap titik acuan. Nilainya perlu disertai arah, misalnya 5 meter di sebelah timur titik awal. Pada garis bilangan, kita dapat memilih arah timur sebagai positif dan barat sebagai negatif; pilihan acuan dan arah positif harus dinyatakan dengan jelas."
+              },
+              {
+                "heading": "Jarak berbeda dari perpindahan",
+                "body": "Jarak adalah panjang seluruh lintasan, sedangkan perpindahan adalah perubahan posisi dari awal ke akhir dan memiliki arah. Jika seseorang berjalan 3 m ke timur lalu 3 m ke barat, jaraknya 6 m tetapi perpindahannya 0 m karena ia kembali ke posisi awal."
+              },
+              {
+                "heading": "Menghitung perpindahan pada satu garis",
+                "body": "Perpindahan = posisi akhir - posisi awal. Jika posisi awal x₁ = 2 m dan posisi akhir x₂ = 9 m, perpindahannya 9 - 2 = +7 m. Tanda positif menunjukkan arah yang sudah dipilih sebagai positif; perpindahan negatif menunjukkan arah sebaliknya."
+              }
+            ],
+            "keyTakeaways": [
+              "Posisi selalu dinyatakan terhadap titik acuan.",
+              "Jarak merupakan besaran skalar.",
+              "Perpindahan merupakan besaran vektor yang memiliki arah."
+            ],
+            "questions": [
+              {
+                "id": "posisi-perpindahan-q1",
+                "type": "multiple-choice",
+                "prompt": "Seorang siswa berjalan 3 m ke timur lalu 3 m ke barat. Berapa perpindahannya?",
+                "choices": [
+                  "0 m",
+                  "3 m ke timur",
+                  "3 m ke barat",
+                  "6 m"
+                ],
+                "answer": "0 m",
+                "explanation": "Posisi akhirnya sama dengan posisi awal, jadi perpindahannya nol."
+              },
+              {
+                "id": "posisi-perpindahan-q2",
+                "type": "short-answer",
+                "prompt": "Seseorang berpindah dari x = 2 m ke x = 9 m. Berapa perpindahannya?",
+                "answer": "7 m",
+                "explanation": "Perpindahan = posisi akhir - posisi awal = 9 - 2 = 7 m."
+              },
+              {
+                "id": "posisi-perpindahan-q3",
+                "type": "multiple-choice",
+                "prompt": "Seorang pelari berlari satu putaran penuh pada lintasan melingkar lalu kembali ke titik awal. Perpindahannya adalah ...",
+                "choices": [
+                  "0 m",
+                  "sama dengan panjang lintasan",
+                  "setengah panjang lintasan",
+                  "tidak dapat ditentukan tanpa waktu"
+                ],
+                "answer": "0 m",
+                "explanation": "Posisi awal dan akhir sama, sehingga perubahan posisi atau perpindahannya nol meskipun jarak tempuhnya tidak nol."
+              },
+              {
+                "id": "posisi-perpindahan-q4",
+                "type": "short-answer",
+                "prompt": "Posisi benda berubah dari x = -3 m menjadi x = 4 m. Berapa perpindahannya?",
+                "answer": "7 m",
+                "explanation": "Perpindahan = x akhir - x awal = 4 - (-3) = 7 m."
+              }
+            ]
+          },
+          {
+            "id": "kecepatan-dan-percepatan",
+            "title": "Kecepatan dan Percepatan",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Kecepatan rata-rata",
+                "body": "Kecepatan rata-rata adalah perpindahan dibagi selang waktu: v rata-rata = Δx/Δt. Dalam SI satuannya meter per sekon (m/s). Karena memakai perpindahan, kecepatan memiliki arah. Kelajuan rata-rata berbeda: jarak total dibagi waktu total dan tidak menyatakan arah."
+              },
+              {
+                "heading": "Percepatan",
+                "body": "Percepatan mengukur perubahan kecepatan tiap satuan waktu: a = (v akhir - v awal)/Δt. Satuannya m/s². Benda yang kecepatannya berubah mengalami percepatan, termasuk saat melambat; arah percepatan yang berlawanan dengan kecepatan biasanya membuat laju benda berkurang."
+              },
+              {
+                "heading": "Gerak dengan percepatan tetap",
+                "body": "Jika percepatan konstan, kecepatan setelah waktu t dapat dihitung dengan v = v₀ + at. Contoh: benda mula-mula diam dan dipercepat 2 m/s² selama 3 s, kecepatannya menjadi 0 + (2 × 3) = 6 m/s. Rumus ini berlaku selama percepatannya tetap."
+              },
+              {
+                "heading": "Membaca tanda dan satuan",
+                "body": "Tentukan dahulu arah positif. Nilai kecepatan negatif menunjukkan gerak ke arah sebaliknya, bukan kelajuan negatif. Sebelum menghitung, samakan satuan waktu dan jarak; misalnya 1 menit = 60 sekon."
+              }
+            ],
+            "keyTakeaways": [
+              "Kecepatan rata-rata = perpindahan / waktu.",
+              "Percepatan = perubahan kecepatan / waktu.",
+              "Tanda dan arah membantu menjelaskan gerak."
+            ],
+            "questions": [
+              {
+                "id": "kecepatan-percepatan-q1",
+                "type": "multiple-choice",
+                "prompt": "Benda menempuh perpindahan 20 m dalam 4 s. Kecepatan rata-ratanya adalah ...",
+                "choices": [
+                  "4 m/s",
+                  "5 m/s",
+                  "16 m/s",
+                  "80 m/s"
+                ],
+                "answer": "5 m/s",
+                "explanation": "Kecepatan rata-rata = 20 m / 4 s = 5 m/s."
+              },
+              {
+                "id": "kecepatan-percepatan-q2",
+                "type": "short-answer",
+                "prompt": "Kecepatan berubah dari 2 m/s menjadi 8 m/s dalam 3 s. Berapa percepatannya?",
+                "answer": "2 m/s^2",
+                "explanation": "Percepatan = (8 - 2) m/s / 3 s = 2 m/s^2."
+              },
+              {
+                "id": "kecepatan-percepatan-q3",
+                "type": "multiple-choice",
+                "prompt": "Kecepatan benda berubah dari 4 m/s menjadi 10 m/s dalam 2 s. Percepatannya adalah ...",
+                "choices": [
+                  "2 m/s²",
+                  "3 m/s²",
+                  "5 m/s²",
+                  "7 m/s²"
+                ],
+                "answer": "3 m/s²",
+                "explanation": "a = (v akhir - v awal)/waktu = (10 - 4)/2 = 3 m/s²."
+              },
+              {
+                "id": "kecepatan-percepatan-q4",
+                "type": "short-answer",
+                "prompt": "Benda mula-mula diam lalu mengalami percepatan tetap 2 m/s² selama 5 s. Berapa kecepatan akhirnya?",
+                "answer": "10 m/s",
+                "explanation": "Gunakan v = v₀ + at. Dengan v₀ = 0, v = 0 + (2 × 5) = 10 m/s."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hukum-newton",
+        "title": "Hukum Newton dan Gaya",
+        "description": "Menjelaskan perubahan gerak melalui resultan gaya dan hukum-hukum Newton.",
+        "lessons": [
+          {
+            "id": "hukum-newton-resultan-gaya",
+            "title": "Hukum Newton dan Resultan Gaya",
+            "estimatedMinutes": 13,
+            "sections": [
+              {
+                "heading": "Gaya dan perubahan gerak",
+                "body": "Gaya adalah tarikan atau dorongan yang dapat mengubah kecepatan atau bentuk benda. Gaya merupakan besaran vektor: besar dan arahnya penting. Beberapa gaya yang bekerja pada benda dijumlahkan sebagai resultan gaya. Jika resultannya nol, gaya-gaya seimbang dan percepatan benda nol."
+              },
+              {
+                "heading": "Hukum I Newton: kelembaman",
+                "body": "Benda mempertahankan keadaan diam atau bergerak lurus beraturan jika resultan gaya yang bekerja padanya nol. Kecenderungan mempertahankan keadaan gerak ini disebut kelembaman. Saat bus direm mendadak, tubuh penumpang terdorong ke depan karena tubuh cenderung mempertahankan geraknya."
+              },
+              {
+                "heading": "Hukum II Newton",
+                "body": "Percepatan sebanding dengan resultan gaya dan berbanding terbalik dengan massa: ΣF = ma. Jika gaya resultan 12 N bekerja pada massa 3 kg, percepatannya a = 12/3 = 4 m/s². Untuk massa tetap, gaya lebih besar menghasilkan percepatan lebih besar."
+              },
+              {
+                "heading": "Hukum III Newton: aksi dan reaksi",
+                "body": "Jika benda A memberi gaya pada benda B, benda B memberi gaya yang sama besar tetapi berlawanan arah pada benda A. Pasangan gaya ini bekerja pada dua benda berbeda, sehingga tidak saling menghapus pada satu benda. Saat berjalan, kaki mendorong tanah ke belakang dan tanah mendorong tubuh ke depan."
+              }
+            ],
+            "keyTakeaways": [
+              "Resultan gaya adalah jumlah vektor semua gaya pada benda.",
+              "Resultan nol berarti percepatan nol, bukan selalu berarti benda diam.",
+              "Hukum II Newton: ΣF = ma.",
+              "Pasangan aksi-reaksi sama besar, berlawanan arah, dan bekerja pada benda berbeda."
+            ],
+            "questions": [
+              {
+                "id": "hukum-newton-q1",
+                "type": "multiple-choice",
+                "prompt": "Gaya resultan 12 N bekerja pada benda bermassa 3 kg. Berapa percepatannya?",
+                "choices": [
+                  "0,25 m/s²",
+                  "4 m/s²",
+                  "9 m/s²",
+                  "36 m/s²"
+                ],
+                "answer": "4 m/s²",
+                "explanation": "Hukum II Newton: a = ΣF/m = 12 N/3 kg = 4 m/s²."
+              },
+              {
+                "id": "hukum-newton-q2",
+                "type": "short-answer",
+                "prompt": "Dua gaya berlawanan arah, 10 N ke kanan dan 4 N ke kiri, bekerja pada benda. Berapa besar resultannya?",
+                "answer": "6 N",
+                "explanation": "Untuk gaya berlawanan arah, kurangkan besarnya: 10 - 4 = 6 N. Arahnya ke kanan."
+              },
+              {
+                "id": "hukum-newton-q3",
+                "type": "multiple-choice",
+                "prompt": "Jika resultan gaya pada benda nol, pernyataan yang benar adalah ...",
+                "choices": [
+                  "Benda pasti diam",
+                  "Benda pasti bergerak makin cepat",
+                  "Percepatan benda nol",
+                  "Tidak ada gaya yang bekerja"
+                ],
+                "answer": "Percepatan benda nol",
+                "explanation": "Resultan nol berarti a = 0. Benda dapat diam atau tetap bergerak lurus dengan kecepatan konstan."
+              },
+              {
+                "id": "hukum-newton-q4",
+                "type": "short-answer",
+                "prompt": "Benda bermassa 5 kg mengalami percepatan 2 m/s². Berapa resultan gaya yang bekerja?",
+                "answer": "10 N",
+                "explanation": "ΣF = ma = 5 kg × 2 m/s² = 10 N."
+              }
+            ]
+          },
+          {
+            "id": "berat-dan-gaya-normal",
+            "title": "Berat, Gaya Normal, dan Gesekan",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Massa dan berat bukan hal yang sama",
+                "body": "Massa menyatakan banyaknya materi dan satuannya kilogram (kg). Berat adalah gaya gravitasi pada benda: w = mg, dengan g percepatan gravitasi dalam m/s². Benda bermassa 4 kg memiliki berat sekitar 40 N jika g = 10 m/s². Massa tetap, sedangkan berat dapat berbeda di tempat dengan gravitasi berbeda."
+              },
+              {
+                "heading": "Gaya normal dari permukaan",
+                "body": "Gaya normal adalah gaya kontak dari permukaan yang arahnya tegak lurus permukaan. Pada benda diam di lantai datar tanpa gaya vertikal lain, besar gaya normal sama dengan berat. Kesamaan ini tidak berlaku otomatis jika benda dipercepat vertikal atau ada gaya tambahan."
+              },
+              {
+                "heading": "Gaya gesek",
+                "body": "Gaya gesek muncul saat dua permukaan bersentuhan dan arahnya menentang gerak relatif atau kecenderungan gerak. Gesekan membantu kita berjalan tanpa terpeleset, tetapi juga menyebabkan energi mekanik berubah menjadi panas. Besarnya dipengaruhi sifat permukaan dan gaya tekan."
+              },
+              {
+                "heading": "Diagram gaya sederhana",
+                "body": "Untuk menganalisis benda di atas lantai, gambarkan berat ke bawah, gaya normal ke atas, dan gaya dorong atau gesek secara mendatar. Pilih sumbu, tentukan arah positif, lalu jumlahkan gaya pada tiap sumbu. Diagram ini membantu menghindari kekeliruan arah."
+              }
+            ],
+            "keyTakeaways": [
+              "Massa bersatuan kg, sedangkan berat adalah gaya bersatuan N.",
+              "Berat dihitung dengan w = mg.",
+              "Gaya normal selalu tegak lurus permukaan kontak.",
+              "Gaya gesek menentang gerak relatif antara permukaan."
+            ],
+            "questions": [
+              {
+                "id": "berat-normal-q1",
+                "type": "multiple-choice",
+                "prompt": "Berapakah berat benda bermassa 6 kg jika g = 10 m/s²?",
+                "choices": [
+                  "0,6 N",
+                  "6 N",
+                  "60 N",
+                  "600 N"
+                ],
+                "answer": "60 N",
+                "explanation": "Berat w = mg = 6 kg × 10 m/s² = 60 N."
+              },
+              {
+                "id": "berat-normal-q2",
+                "type": "short-answer",
+                "prompt": "Apa satuan SI untuk berat?",
+                "answer": "N",
+                "explanation": "Berat adalah gaya, sehingga satuan SI-nya newton (N)."
+              },
+              {
+                "id": "berat-normal-q3",
+                "type": "multiple-choice",
+                "prompt": "Arah gaya normal pada benda yang berada di atas lantai datar adalah ...",
+                "choices": [
+                  "Sejajar lantai",
+                  "Tegak lurus lantai ke atas",
+                  "Selalu ke kanan",
+                  "Selalu searah gerak"
+                ],
+                "answer": "Tegak lurus lantai ke atas",
+                "explanation": "Gaya normal tegak lurus permukaan kontak. Untuk lantai datar, arahnya ke atas."
+              },
+              {
+                "id": "berat-normal-q4",
+                "type": "short-answer",
+                "prompt": "Benda bermassa 2 kg berada di tempat dengan g = 9,8 m/s². Berapa beratnya?",
+                "answer": "19,6 N",
+                "explanation": "w = mg = 2 × 9,8 = 19,6 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "usaha-energi",
+        "title": "Usaha dan Energi",
+        "description": "Menghubungkan gaya dengan perpindahan serta memahami perubahan energi mekanik.",
+        "lessons": [
+          {
+            "id": "usaha-dan-energi-kinetik",
+            "title": "Usaha dan Energi Kinetik",
+            "estimatedMinutes": 12,
+            "sections": [
+              {
+                "heading": "Usaha dalam fisika",
+                "body": "Usaha oleh gaya konstan dihitung dengan W = F s cos θ, dengan F gaya, s perpindahan, dan θ sudut antara gaya dan perpindahan. Jika gaya searah perpindahan, W = Fs. Jika gaya tegak lurus perpindahan, usaha gaya itu nol."
+              },
+              {
+                "heading": "Tanda usaha",
+                "body": "Usaha bernilai positif jika gaya memiliki komponen searah perpindahan, negatif jika komponen gayanya berlawanan arah, dan nol jika gaya tegak lurus perpindahan atau tidak ada perpindahan. Satu joule sama dengan satu newton meter (1 J = 1 N·m)."
+              },
+              {
+                "heading": "Energi kinetik",
+                "body": "Energi kinetik adalah energi karena gerak: Eₖ = 1/2 mv². Massa dalam kilogram dan kecepatan dalam m/s menghasilkan energi dalam joule. Jika kecepatan menjadi dua kali, energi kinetik menjadi empat kali karena kecepatan dikuadratkan."
+              },
+              {
+                "heading": "Teorema usaha-energi",
+                "body": "Usaha total oleh semua gaya sama dengan perubahan energi kinetik: Wtotal = ΔEₖ. Jika usaha total positif, energi kinetik bertambah; jika negatif, energi kinetik berkurang. Perhatikan bahwa yang dipakai adalah usaha total, bukan hanya satu gaya jika ada gaya lain yang bekerja."
+              }
+            ],
+            "keyTakeaways": [
+              "Usaha gaya konstan: W = F s cos θ.",
+              "Usaha searah perpindahan positif; usaha berlawanan arah negatif.",
+              "Energi kinetik: Eₖ = 1/2 mv².",
+              "Usaha total sama dengan perubahan energi kinetik."
+            ],
+            "questions": [
+              {
+                "id": "usaha-energi-q1",
+                "type": "multiple-choice",
+                "prompt": "Gaya 10 N mendorong benda sejauh 3 m searah gerak. Berapa usaha yang dilakukan?",
+                "choices": [
+                  "3 J",
+                  "13 J",
+                  "30 J",
+                  "60 J"
+                ],
+                "answer": "30 J",
+                "explanation": "Gaya searah perpindahan, jadi W = Fs = 10 × 3 = 30 J."
+              },
+              {
+                "id": "usaha-energi-q2",
+                "type": "short-answer",
+                "prompt": "Benda bermassa 2 kg bergerak dengan kecepatan 3 m/s. Berapa energi kinetiknya?",
+                "answer": "9 J",
+                "explanation": "Eₖ = 1/2 mv² = 1/2 × 2 × 3² = 9 J."
+              },
+              {
+                "id": "usaha-energi-q3",
+                "type": "multiple-choice",
+                "prompt": "Usaha oleh gaya yang arahnya tegak lurus perpindahan adalah ...",
+                "choices": [
+                  "Positif maksimum",
+                  "Negatif maksimum",
+                  "Nol",
+                  "Sama dengan gaya"
+                ],
+                "answer": "Nol",
+                "explanation": "W = F s cos θ. Untuk θ = 90°, cos 90° = 0, sehingga usaha gaya tersebut nol."
+              },
+              {
+                "id": "usaha-energi-q4",
+                "type": "short-answer",
+                "prompt": "Usaha total 15 J dilakukan pada benda yang mula-mula memiliki energi kinetik 5 J. Berapa energi kinetik akhirnya?",
+                "answer": "20 J",
+                "explanation": "Wtotal = ΔEₖ = Eakhir - Eawal. Maka Eakhir = 5 J + 15 J = 20 J."
+              }
+            ]
+          },
+          {
+            "id": "energi-potensial-kekekalan",
+            "title": "Energi Potensial dan Kekekalan Energi",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Energi potensial gravitasi",
+                "body": "Dekat permukaan bumi, energi potensial gravitasi relatif terhadap titik acuan dihitung dengan Eₚ = mgh. Nilainya bergantung pada massa, percepatan gravitasi, dan ketinggian terhadap acuan. Jika ketinggian digandakan, energi potensial terhadap acuan yang sama juga menjadi dua kali."
+              },
+              {
+                "heading": "Energi mekanik",
+                "body": "Energi mekanik adalah jumlah energi kinetik dan potensial: Eₘ = Eₖ + Eₚ. Pada benda jatuh, energi potensial berkurang sementara energi kinetik bertambah. Tanpa gesekan atau gaya nonkonservatif, jumlah energi mekanik tetap."
+              },
+              {
+                "heading": "Contoh perubahan energi",
+                "body": "Benda bermassa 2 kg berada 5 m di atas tanah dengan g = 10 m/s². Energi potensialnya 2 × 10 × 5 = 100 J. Jika dilepas dari keadaan diam dan hambatan udara diabaikan, tepat sebelum menyentuh tanah energi kinetiknya menjadi sekitar 100 J."
+              },
+              {
+                "heading": "Peran gesekan",
+                "body": "Jika ada gesekan atau hambatan udara, sebagian energi mekanik berubah menjadi energi termal atau bentuk lain. Energi total tetap kekal, tetapi energi mekanik benda saja tidak lagi tetap. Karena itu, asumsi tanpa gesekan perlu disebutkan saat memakai kekekalan energi mekanik."
+              }
+            ],
+            "keyTakeaways": [
+              "Energi potensial gravitasi dekat bumi: Eₚ = mgh.",
+              "Energi mekanik adalah jumlah energi kinetik dan potensial.",
+              "Tanpa gaya nonkonservatif, energi mekanik tetap.",
+              "Gesekan mengubah sebagian energi mekanik menjadi bentuk energi lain."
+            ],
+            "questions": [
+              {
+                "id": "energi-potensial-q1",
+                "type": "multiple-choice",
+                "prompt": "Benda bermassa 3 kg berada 4 m di atas tanah. Jika g = 10 m/s², energi potensialnya adalah ...",
+                "choices": [
+                  "12 J",
+                  "30 J",
+                  "120 J",
+                  "240 J"
+                ],
+                "answer": "120 J",
+                "explanation": "Eₚ = mgh = 3 × 10 × 4 = 120 J."
+              },
+              {
+                "id": "energi-potensial-q2",
+                "type": "short-answer",
+                "prompt": "Sebuah benda memiliki energi kinetik 20 J dan energi potensial 30 J. Berapa energi mekaniknya?",
+                "answer": "50 J",
+                "explanation": "Eₘ = Eₖ + Eₚ = 20 + 30 = 50 J."
+              },
+              {
+                "id": "energi-potensial-q3",
+                "type": "multiple-choice",
+                "prompt": "Saat benda jatuh tanpa hambatan udara, bagaimana perubahan energi potensial dan kinetiknya?",
+                "choices": [
+                  "Keduanya bertambah",
+                  "Potensial bertambah, kinetik berkurang",
+                  "Potensial berkurang, kinetik bertambah",
+                  "Keduanya selalu tetap nol"
+                ],
+                "answer": "Potensial berkurang, kinetik bertambah",
+                "explanation": "Ketinggian berkurang sehingga energi potensial menurun; kecepatan bertambah sehingga energi kinetik meningkat."
+              },
+              {
+                "id": "energi-potensial-q4",
+                "type": "short-answer",
+                "prompt": "Benda bermassa 2 kg berada pada ketinggian 3 m. Jika g = 10 m/s², berapa energi potensialnya?",
+                "answer": "60 J",
+                "explanation": "Eₚ = mgh = 2 × 10 × 3 = 60 J."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ipa-smp",
+    "title": "Ilmu Pengetahuan Alam",
+    "level": "SMP",
+    "description": "Mempelajari hubungan makhluk hidup, lingkungan, dan proses dasar tubuh manusia.",
+    "units": [
+      {
+        "id": "ekosistem-smp",
+        "title": "Ekosistem",
+        "description": "Mengenali komponen ekosistem, hubungan makan, dan keseimbangan lingkungan.",
+        "lessons": [
+          {
+            "id": "komponen-ekosistem",
+            "title": "Komponen Biotik dan Abiotik",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Apa yang disebut ekosistem?",
+                "body": "Ekosistem adalah hubungan timbal balik antara makhluk hidup dan lingkungan fisiknya di suatu tempat. Kolam, kebun, dan hutan merupakan contoh ekosistem. Batas ekosistem ditentukan oleh konteks pengamatan, bukan selalu oleh batas wilayah yang terlihat."
+              },
+              {
+                "heading": "Komponen biotik",
+                "body": "Komponen biotik adalah semua makhluk hidup, misalnya tumbuhan, hewan, jamur, dan bakteri. Berdasarkan perannya, organisme dapat menjadi produsen, konsumen, atau pengurai. Satu organisme dapat berinteraksi dengan banyak organisme lain dalam ekosistem."
+              },
+              {
+                "heading": "Komponen abiotik",
+                "body": "Komponen abiotik adalah unsur tak hidup yang memengaruhi kehidupan, seperti air, cahaya matahari, suhu, tanah, dan udara. Ketersediaan cahaya, misalnya, memengaruhi laju fotosintesis tumbuhan; perubahan suhu atau air dapat mengubah organisme yang mampu hidup di suatu tempat."
+              },
+              {
+                "heading": "Interaksi dan perubahan",
+                "body": "Komponen biotik dan abiotik saling memengaruhi. Tumbuhan memerlukan cahaya, air, dan mineral, sementara akar dapat membantu menahan tanah. Jika satu komponen berubah, komponen lain mungkin ikut berubah, tetapi dampaknya bergantung pada kondisi dan hubungan dalam ekosistem tersebut."
+              }
+            ],
+            "keyTakeaways": [
+              "Ekosistem mencakup makhluk hidup dan lingkungan fisiknya.",
+              "Produsen, konsumen, dan pengurai adalah peran biotik yang berbeda.",
+              "Air, cahaya, suhu, tanah, dan udara termasuk komponen abiotik.",
+              "Perubahan satu komponen dapat memengaruhi hubungan dalam ekosistem."
+            ],
+            "questions": [
+              {
+                "id": "komponen-ekosistem-q1",
+                "type": "multiple-choice",
+                "prompt": "Manakah yang termasuk komponen abiotik dalam ekosistem kebun?",
+                "choices": [
+                  "Cacing tanah",
+                  "Rumput",
+                  "Cahaya matahari",
+                  "Jamur"
+                ],
+                "answer": "Cahaya matahari",
+                "explanation": "Cahaya matahari adalah unsur tak hidup yang memengaruhi kehidupan, sehingga termasuk komponen abiotik."
+              },
+              {
+                "id": "komponen-ekosistem-q2",
+                "type": "short-answer",
+                "prompt": "Apa istilah untuk organisme yang menguraikan sisa makhluk hidup?",
+                "answer": "pengurai",
+                "explanation": "Pengurai, seperti banyak jenis jamur dan bakteri, memecah sisa organisme dan mengembalikan unsur hara ke lingkungan."
+              },
+              {
+                "id": "komponen-ekosistem-q3",
+                "type": "multiple-choice",
+                "prompt": "Mengapa tumbuhan hijau disebut produsen?",
+                "choices": [
+                  "Karena memakan semua hewan",
+                  "Karena membuat bahan organik melalui fotosintesis",
+                  "Karena menguraikan batuan",
+                  "Karena tidak membutuhkan energi"
+                ],
+                "answer": "Karena membuat bahan organik melalui fotosintesis",
+                "explanation": "Tumbuhan menggunakan energi cahaya untuk membuat bahan organik dari air dan karbon dioksida melalui fotosintesis."
+              },
+              {
+                "id": "komponen-ekosistem-q4",
+                "type": "short-answer",
+                "prompt": "Selain air dan tanah, gas apa dari udara yang digunakan tumbuhan dalam fotosintesis?",
+                "answer": "karbon dioksida",
+                "explanation": "Tumbuhan menggunakan karbon dioksida dan air dalam fotosintesis dengan bantuan energi cahaya."
+              }
+            ]
+          },
+          {
+            "id": "rantai-makanan",
+            "title": "Rantai Makanan dan Jaring-Jaring Makanan",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Perpindahan energi melalui makan",
+                "body": "Rantai makanan menunjukkan urutan perpindahan energi ketika satu organisme dimakan organisme lain. Contohnya rumput → belalang → katak → ular. Panah dibaca dari organisme yang dimakan menuju pemakan, yaitu arah perpindahan energi."
+              },
+              {
+                "heading": "Tingkat trofik",
+                "body": "Produsen menempati tingkat trofik awal karena menyimpan energi dari fotosintesis. Konsumen primer memakan produsen, konsumen sekunder memakan konsumen primer, dan seterusnya. Pengurai memperoleh bahan dari sisa organisme pada berbagai tingkat."
+              },
+              {
+                "heading": "Mengapa energi berkurang?",
+                "body": "Tidak seluruh energi pada makanan diteruskan ke tingkat trofik berikutnya. Organisme menggunakan sebagian energi untuk bergerak, tumbuh, dan menjalankan proses tubuh; sebagian juga dilepaskan sebagai panas atau tersisa sebagai bahan yang tidak dimakan."
+              },
+              {
+                "heading": "Jaring-jaring dan keseimbangan",
+                "body": "Di alam, satu organisme dapat memiliki lebih dari satu sumber makanan dan pemangsa. Beberapa rantai yang saling terhubung membentuk jaring-jaring makanan. Karena itu, berkurangnya satu populasi dapat berdampak pada beberapa populasi lain, dan dampaknya tidak selalu sederhana."
+              }
+            ],
+            "keyTakeaways": [
+              "Rantai makanan menunjukkan aliran energi antarmakhluk hidup.",
+              "Arah panah menunjukkan perpindahan energi menuju organisme pemakan.",
+              "Energi yang tersedia umumnya berkurang pada tingkat trofik lebih tinggi.",
+              "Jaring-jaring makanan menghubungkan beberapa rantai makanan."
+            ],
+            "questions": [
+              {
+                "id": "rantai-makanan-q1",
+                "type": "multiple-choice",
+                "prompt": "Pada rantai rumput → belalang → katak, organisme yang menjadi konsumen primer adalah ...",
+                "choices": [
+                  "Rumput",
+                  "Belalang",
+                  "Katak",
+                  "Pengurai"
+                ],
+                "answer": "Belalang",
+                "explanation": "Belalang memakan produsen (rumput), sehingga menjadi konsumen primer."
+              },
+              {
+                "id": "rantai-makanan-q2",
+                "type": "short-answer",
+                "prompt": "Pada rantai padi → tikus → ular, ke arah organisme mana panah menunjukkan perpindahan energi?",
+                "answer": "ular",
+                "explanation": "Panah menunjukkan energi berpindah dari organisme yang dimakan ke pemakannya, jadi dari tikus menuju ular."
+              },
+              {
+                "id": "rantai-makanan-q3",
+                "type": "multiple-choice",
+                "prompt": "Mengapa energi yang tersedia cenderung lebih sedikit pada tingkat trofik yang lebih tinggi?",
+                "choices": [
+                  "Energi diciptakan ulang oleh pemangsa",
+                  "Organisme memakai dan melepaskan sebagian energi",
+                  "Produsen tidak menyimpan energi",
+                  "Semua energi berubah menjadi tanah"
+                ],
+                "answer": "Organisme memakai dan melepaskan sebagian energi",
+                "explanation": "Energi digunakan untuk proses hidup dan sebagian dilepaskan sebagai panas, sehingga hanya sebagian yang tersedia untuk tingkat berikutnya."
+              },
+              {
+                "id": "rantai-makanan-q4",
+                "type": "short-answer",
+                "prompt": "Apa nama kumpulan beberapa rantai makanan yang saling berhubungan?",
+                "answer": "jaring-jaring makanan",
+                "explanation": "Jaring-jaring makanan menggambarkan hubungan makan yang lebih beragam daripada satu rantai tunggal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pencernaan-manusia",
+        "title": "Sistem Pencernaan Manusia",
+        "description": "Memahami jalur makanan dan fungsi organ dalam pencernaan.",
+        "lessons": [
+          {
+            "id": "organ-pencernaan",
+            "title": "Organ dan Jalur Pencernaan",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Pencernaan mekanis dan kimiawi",
+                "body": "Pencernaan memecah makanan agar zat gizinya dapat diserap tubuh. Pencernaan mekanis mengubah ukuran makanan secara fisik, misalnya mengunyah. Pencernaan kimiawi menggunakan enzim dan cairan pencernaan untuk menguraikan molekul makanan menjadi bentuk yang lebih sederhana."
+              },
+              {
+                "heading": "Dari mulut ke lambung",
+                "body": "Makanan dikunyah dan bercampur dengan air liur di mulut. Setelah ditelan, makanan melewati kerongkongan menuju lambung. Gerak peristaltik, yaitu kontraksi bergelombang otot saluran cerna, membantu mendorong makanan."
+              },
+              {
+                "heading": "Usus halus dan penyerapan",
+                "body": "Di usus halus, pencernaan dilanjutkan dengan bantuan enzim dan cairan dari organ terkait. Permukaan usus halus memiliki lipatan dan jonjot yang memperluas daerah penyerapan. Zat gizi hasil pencernaan kemudian masuk ke aliran darah atau jalur pengangkutan lain."
+              },
+              {
+                "heading": "Usus besar dan sisa pencernaan",
+                "body": "Usus besar menyerap sebagian air dan membantu membentuk feses dari sisa yang tidak dicerna. Feses disimpan sementara di rektum sebelum dikeluarkan melalui anus. Kebiasaan makan beragam serat dan minum cukup air membantu menjaga fungsi pencernaan."
+              }
+            ],
+            "keyTakeaways": [
+              "Pencernaan dapat berlangsung secara mekanis dan kimiawi.",
+              "Peristaltik membantu mendorong makanan di sepanjang saluran cerna.",
+              "Usus halus menjadi tempat utama penyerapan zat gizi.",
+              "Usus besar menyerap sebagian air dan membantu membentuk feses."
+            ],
+            "questions": [
+              {
+                "id": "organ-pencernaan-q1",
+                "type": "multiple-choice",
+                "prompt": "Di organ manakah sebagian besar zat gizi hasil pencernaan diserap?",
+                "choices": [
+                  "Kerongkongan",
+                  "Lambung",
+                  "Usus halus",
+                  "Usus besar"
+                ],
+                "answer": "Usus halus",
+                "explanation": "Permukaan usus halus yang berlipat dan memiliki jonjot memperluas daerah penyerapan zat gizi."
+              },
+              {
+                "id": "organ-pencernaan-q2",
+                "type": "short-answer",
+                "prompt": "Apa nama gerak bergelombang otot yang mendorong makanan di saluran cerna?",
+                "answer": "peristaltik",
+                "explanation": "Gerak peristaltik adalah kontraksi bergelombang otot saluran cerna yang mendorong makanan."
+              },
+              {
+                "id": "organ-pencernaan-q3",
+                "type": "multiple-choice",
+                "prompt": "Fungsi utama usus besar yang dibahas pada materi ini adalah ...",
+                "choices": [
+                  "Mengunyah makanan",
+                  "Menyerap sebagian air dan membentuk feses",
+                  "Mendorong udara ke paru-paru",
+                  "Menghasilkan empedu"
+                ],
+                "answer": "Menyerap sebagian air dan membentuk feses",
+                "explanation": "Usus besar menyerap sebagian air dari sisa pencernaan dan membantu membentuk feses."
+              },
+              {
+                "id": "organ-pencernaan-q4",
+                "type": "short-answer",
+                "prompt": "Sebutkan satu contoh pencernaan mekanis.",
+                "answer": "mengunyah",
+                "explanation": "Mengunyah memecah makanan secara fisik menjadi potongan lebih kecil, sehingga merupakan pencernaan mekanis."
+              }
+            ]
+          },
+          {
+            "id": "enzim-pencernaan",
+            "title": "Zat Gizi dan Enzim Pencernaan",
+            "estimatedMinutes": 12,
+            "sections": [
+              {
+                "heading": "Kelompok zat gizi",
+                "body": "Karbohidrat, protein, dan lemak merupakan zat gizi yang dapat dicerna menjadi molekul lebih sederhana. Karbohidrat menjadi sumber energi penting, protein tersusun dari asam amino, dan lemak berperan sebagai cadangan energi serta penyusun membran sel."
+              },
+              {
+                "heading": "Enzim bekerja secara khusus",
+                "body": "Enzim mempercepat reaksi kimia tanpa habis terpakai dan bekerja pada substrat tertentu. Amilase membantu menguraikan pati, protease menguraikan protein, dan lipase menguraikan lemak. Suhu dan tingkat keasaman dapat memengaruhi kerja enzim."
+              },
+              {
+                "heading": "Peran mulut dan lambung",
+                "body": "Amilase dalam air liur mulai mencerna pati di mulut. Di lambung, suasana asam membantu kerja enzim pepsin yang mencerna protein. Pencernaan di lambung tidak menggantikan proses lanjutan di usus halus."
+              },
+              {
+                "heading": "Pencernaan dan penyerapan",
+                "body": "Hasil pencernaan perlu cukup kecil agar dapat diserap. Molekul sederhana seperti glukosa dan asam amino dapat melintasi permukaan usus menuju sistem transport tubuh. Makanan yang belum diuraikan atau tidak diserap akan bergerak ke bagian saluran pencernaan berikutnya."
+              }
+            ],
+            "keyTakeaways": [
+              "Enzim mempercepat reaksi pencernaan dan bekerja pada substrat tertentu.",
+              "Amilase membantu mencerna pati, protease protein, dan lipase lemak.",
+              "Amilase air liur mulai bekerja di mulut.",
+              "Zat gizi hasil pencernaan perlu diserap agar dapat dimanfaatkan tubuh."
+            ],
+            "questions": [
+              {
+                "id": "enzim-pencernaan-q1",
+                "type": "multiple-choice",
+                "prompt": "Enzim yang membantu menguraikan pati adalah ...",
+                "choices": [
+                  "Lipase",
+                  "Amilase",
+                  "Protease",
+                  "Pepsin"
+                ],
+                "answer": "Amilase",
+                "explanation": "Amilase membantu menguraikan pati, salah satu jenis karbohidrat."
+              },
+              {
+                "id": "enzim-pencernaan-q2",
+                "type": "short-answer",
+                "prompt": "Enzim apa yang berperan menguraikan lemak?",
+                "answer": "lipase",
+                "explanation": "Lipase menguraikan lemak menjadi komponen yang lebih sederhana."
+              },
+              {
+                "id": "enzim-pencernaan-q3",
+                "type": "multiple-choice",
+                "prompt": "Di manakah amilase dalam air liur mulai membantu pencernaan?",
+                "choices": [
+                  "Mulut",
+                  "Lambung",
+                  "Usus besar",
+                  "Rektum"
+                ],
+                "answer": "Mulut",
+                "explanation": "Amilase air liur bercampur dengan makanan di mulut dan mulai menguraikan pati."
+              },
+              {
+                "id": "enzim-pencernaan-q4",
+                "type": "short-answer",
+                "prompt": "Enzim pencernaan bekerja pada zat sasaran tertentu. Apa istilah untuk zat yang dikenali dan diubah oleh enzim?",
+                "answer": "substrat",
+                "explanation": "Substrat adalah molekul yang menjadi sasaran kerja enzim."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bahasa-indonesia-smp",
+    "title": "Bahasa Indonesia",
+    "level": "SMP",
+    "description": "Membaca, memahami, dan menyusun teks prosedur serta teks eksplanasi.",
+    "units": [
+      {
+        "id": "teks-prosedur",
+        "title": "Teks Prosedur",
+        "description": "Mengenali tujuan, urutan langkah, dan bahasa petunjuk.",
+        "lessons": [
+          {
+            "id": "struktur-teks-prosedur",
+            "title": "Tujuan dan Struktur Teks Prosedur",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Tujuan teks prosedur",
+                "body": "Teks prosedur menyampaikan cara melakukan atau membuat sesuatu melalui langkah yang runtut. Pembaca menggunakan petunjuk untuk mencapai hasil tertentu, misalnya menanam bibit atau mengoperasikan alat sederhana. Tujuan harus jelas dan sesuai dengan langkah yang diberikan."
+              },
+              {
+                "heading": "Bagian-bagian teks",
+                "body": "Teks prosedur umumnya memiliki tujuan, bahan atau alat bila diperlukan, dan langkah-langkah. Beberapa teks juga memuat penutup atau catatan. Susunan bagian dapat menyesuaikan jenis prosedur, tetapi langkah harus disajikan dalam urutan yang dapat diikuti."
+              },
+              {
+                "heading": "Urutan langkah yang logis",
+                "body": "Langkah perlu disusun berdasarkan urutan kerja dan ketergantungan tindakan. Contohnya, menyiapkan pot dilakukan sebelum memasukkan bibit. Kata seperti pertama, kemudian, setelah itu, dan terakhir membantu pembaca memahami urutan."
+              },
+              {
+                "heading": "Menilai kelengkapan petunjuk",
+                "body": "Petunjuk yang baik menyebut tindakan dengan jelas, tidak melewatkan prasyarat penting, dan menggunakan ukuran yang cukup spesifik. Jika satu langkah dapat ditafsirkan dengan beberapa cara, pembaca mungkin mendapat hasil berbeda."
+              }
+            ],
+            "keyTakeaways": [
+              "Teks prosedur membantu pembaca mencapai tujuan melalui langkah runtut.",
+              "Bagian umum mencakup tujuan, alat atau bahan bila perlu, serta langkah.",
+              "Urutan langkah mengikuti urutan dan ketergantungan tindakan.",
+              "Petunjuk yang jelas mengurangi penafsiran yang berbeda."
+            ],
+            "questions": [
+              {
+                "id": "struktur-prosedur-q1",
+                "type": "multiple-choice",
+                "prompt": "Apa tujuan utama teks prosedur?",
+                "choices": [
+                  "Menceritakan tokoh khayalan",
+                  "Menjelaskan cara melakukan sesuatu secara runtut",
+                  "Melaporkan hasil pengamatan saja",
+                  "Menggambarkan suasana tempat"
+                ],
+                "answer": "Menjelaskan cara melakukan sesuatu secara runtut",
+                "explanation": "Teks prosedur memberi petunjuk berurutan agar pembaca dapat melakukan atau membuat sesuatu."
+              },
+              {
+                "id": "struktur-prosedur-q2",
+                "type": "short-answer",
+                "prompt": "Bagian apa yang menjelaskan hasil atau hal yang ingin dicapai dalam teks prosedur?",
+                "answer": "tujuan",
+                "explanation": "Tujuan menyatakan hasil atau hal yang hendak dicapai dengan mengikuti prosedur."
+              },
+              {
+                "id": "struktur-prosedur-q3",
+                "type": "multiple-choice",
+                "prompt": "Kata penghubung manakah yang membantu menunjukkan urutan langkah?",
+                "choices": [
+                  "Namun",
+                  "Kemudian",
+                  "Meskipun",
+                  "Sebab"
+                ],
+                "answer": "Kemudian",
+                "explanation": "Kemudian menandai tindakan yang dilakukan setelah langkah sebelumnya."
+              },
+              {
+                "id": "struktur-prosedur-q4",
+                "type": "multiple-choice",
+                "prompt": "Urutan manakah yang paling masuk akal untuk menanam bibit di pot?",
+                "choices": ["Siram pot, keluarkan tanaman, lalu cari pot", "Siapkan pot, masukkan tanah, tanam bibit, lalu siram", "Tanam bibit, buang tanah, lalu siapkan pot", "Masukkan air, tutup pot, lalu keluarkan bibit"],
+                "answer": "Siapkan pot, masukkan tanah, tanam bibit, lalu siram",
+                "explanation": "Alat dan media disiapkan terlebih dahulu, bibit ditanam setelah tanah tersedia, kemudian tanaman disiram."
+              }
+            ]
+          },
+          {
+            "id": "kaidah-teks-prosedur",
+            "title": "Kaidah Bahasa Teks Prosedur",
+            "estimatedMinutes": 9,
+            "sections": [
+              {
+                "heading": "Kalimat perintah",
+                "body": "Kalimat perintah mengarahkan pembaca melakukan tindakan, misalnya “Potong kertas mengikuti garis.” Bentuk perintah sebaiknya langsung dan santun. Kata kerja tindakan membantu pembaca mengetahui apa yang harus dilakukan."
+              },
+              {
+                "heading": "Keterangan cara dan ukuran",
+                "body": "Keterangan seperti perlahan, selama lima menit, atau hingga larut memberi rincian tentang bagaimana dan kapan langkah dilakukan. Ukuran dan batas yang spesifik membuat petunjuk lebih dapat diulang."
+              },
+              {
+                "heading": "Kata penghubung urutan",
+                "body": "Penanda urutan seperti pertama, selanjutnya, lalu, dan terakhir menghubungkan langkah. Kata tersebut bukan pengganti isi langkah; setiap tindakan tetap perlu dinyatakan dengan jelas."
+              },
+              {
+                "heading": "Pemeriksaan dan revisi",
+                "body": "Baca ulang prosedur dari sudut pandang orang yang belum pernah melakukannya. Periksa apakah alat, bahan, ukuran, urutan, dan hasil tiap langkah cukup jelas. Uji petunjuk dapat menunjukkan bagian yang masih ambigu."
+              }
+            ],
+            "keyTakeaways": [
+              "Kalimat perintah menyatakan tindakan yang harus dilakukan.",
+              "Keterangan cara, waktu, dan ukuran menambah ketepatan petunjuk.",
+              "Penanda urutan membantu menghubungkan langkah-langkah.",
+              "Menguji petunjuk membantu menemukan bagian yang ambigu."
+            ],
+            "questions": [
+              {
+                "id": "kaidah-prosedur-q1",
+                "type": "multiple-choice",
+                "prompt": "Manakah contoh kalimat perintah yang paling jelas?",
+                "choices": [
+                  "Air itu terlihat jernih.",
+                  "Aduk larutan selama dua menit.",
+                  "Larutan dibuat kemarin.",
+                  "Mengapa wadahnya tertutup?"
+                ],
+                "answer": "Aduk larutan selama dua menit.",
+                "explanation": "Kalimat tersebut menggunakan kata kerja tindakan dan memberi batas waktu yang spesifik."
+              },
+              {
+                "id": "kaidah-prosedur-q2",
+                "type": "short-answer",
+                "prompt": "Sebutkan satu contoh penanda urutan dalam teks prosedur.",
+                "answer": "kemudian",
+                "explanation": "Kemudian, pertama, selanjutnya, lalu, dan terakhir dapat menjadi penanda urutan."
+              },
+              {
+                "id": "kaidah-prosedur-q3",
+                "type": "multiple-choice",
+                "prompt": "Informasi tambahan apa yang membuat instruksi “Aduk larutan” lebih terukur?",
+                "choices": [
+                  "Tambahkan lama waktu pengadukan",
+                  "Tambahkan nama tokoh",
+                  "Ubah menjadi kalimat tanya",
+                  "Hilangkan kata kerja"
+                ],
+                "answer": "Tambahkan lama waktu pengadukan",
+                "explanation": "Keterangan seperti “selama dua menit” membuat tindakan lebih spesifik dan mudah diulang."
+              },
+              {
+                "id": "kaidah-prosedur-q4",
+                "type": "multiple-choice",
+                "prompt": "Cara manakah yang paling membantu menemukan langkah prosedur yang masih ambigu?",
+                "choices": ["Menguji petunjuk dengan meminta orang lain mengikutinya", "Menghapus semua kata kerja", "Mengacak urutan langkah", "Menghilangkan ukuran dan keterangan"],
+                "answer": "Menguji petunjuk dengan meminta orang lain mengikutinya",
+                "explanation": "Pembaca yang mencoba mengikuti petunjuk dapat menunjukkan bagian yang kurang jelas atau memiliki lebih dari satu tafsir."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "teks-eksplanasi",
+        "title": "Teks Eksplanasi",
+        "description": "Memahami struktur dan hubungan sebab-akibat dalam penjelasan fenomena.",
+        "lessons": [
+          {
+            "id": "struktur-eksplanasi",
+            "title": "Struktur Teks Eksplanasi",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Menjelaskan fenomena",
+                "body": "Teks eksplanasi menjelaskan bagaimana atau mengapa suatu fenomena terjadi. Fenomena dapat berkaitan dengan alam, sosial, atau budaya. Penjelasan yang baik berfokus pada hubungan dan proses, bukan sekadar menyebutkan peristiwa."
+              },
+              {
+                "heading": "Pernyataan umum",
+                "body": "Bagian awal biasanya mengenalkan fenomena yang akan dijelaskan agar pembaca memahami topiknya. Pernyataan umum dapat memuat definisi atau gambaran ringkas, tetapi tidak harus berisi semua rincian penyebab."
+              },
+              {
+                "heading": "Rangkaian penjelas",
+                "body": "Rangkaian penjelas menyampaikan proses atau sebab-akibat secara runtut. Misalnya, pemanasan permukaan air menyebabkan penguapan; uap air naik dan mendingin; kemudian terbentuk titik-titik air. Tiap hubungan perlu masuk akal dan didukung informasi yang relevan."
+              },
+              {
+                "heading": "Interpretasi atau penutup",
+                "body": "Penutup dapat merangkum proses atau menyampaikan pemahaman akhir. Tidak semua teks eksplanasi memerlukan bagian penutup yang panjang. Hindari menambahkan pendapat yang tidak didukung jika tujuan teks adalah menjelaskan fenomena."
+              }
+            ],
+            "keyTakeaways": [
+              "Teks eksplanasi menjelaskan proses atau sebab suatu fenomena.",
+              "Pernyataan umum mengenalkan fenomena yang dibahas.",
+              "Rangkaian penjelas menguraikan proses atau sebab-akibat.",
+              "Penutup dapat merangkum pemahaman tanpa mengulang semua rincian."
+            ],
+            "questions": [
+              {
+                "id": "struktur-eksplanasi-q1",
+                "type": "multiple-choice",
+                "prompt": "Apa yang terutama dijelaskan dalam teks eksplanasi?",
+                "choices": [
+                  "Cara membuat benda melalui instruksi",
+                  "Bagaimana atau mengapa fenomena terjadi",
+                  "Percakapan antara dua tokoh",
+                  "Daftar harga barang"
+                ],
+                "answer": "Bagaimana atau mengapa fenomena terjadi",
+                "explanation": "Teks eksplanasi menguraikan proses dan/atau sebab terjadinya suatu fenomena."
+              },
+              {
+                "id": "struktur-eksplanasi-q2",
+                "type": "short-answer",
+                "prompt": "Bagian teks eksplanasi yang mengenalkan fenomena disebut apa?",
+                "answer": "pernyataan umum",
+                "explanation": "Pernyataan umum mengenalkan atau memberi gambaran awal tentang fenomena yang akan dijelaskan."
+              },
+              {
+                "id": "struktur-eksplanasi-q3",
+                "type": "multiple-choice",
+                "prompt": "Bagian manakah yang menguraikan proses atau sebab-akibat secara runtut?",
+                "choices": [
+                  "Judul",
+                  "Rangkaian penjelas",
+                  "Daftar pustaka",
+                  "Salam pembuka"
+                ],
+                "answer": "Rangkaian penjelas",
+                "explanation": "Rangkaian penjelas memaparkan proses atau hubungan sebab-akibat yang membentuk fenomena."
+              },
+              {
+                "id": "struktur-eksplanasi-q4",
+                "type": "multiple-choice",
+                "prompt": "Manakah topik yang sesuai untuk teks eksplanasi?",
+                "choices": ["Langkah membuat layang-layang", "Proses terjadinya hujan", "Dialog dua sahabat", "Daftar perlengkapan sekolah"],
+                "answer": "Proses terjadinya hujan",
+                "explanation": "Teks eksplanasi dapat menjelaskan proses fenomena alam, seperti tahapan terjadinya hujan."
+              }
+            ]
+          },
+          {
+            "id": "sebab-akibat-eksplanasi",
+            "title": "Konjungsi Sebab-Akibat dan Urutan",
+            "estimatedMinutes": 9,
+            "sections": [
+              {
+                "heading": "Menandai sebab dan akibat",
+                "body": "Kata karena dan sebab dapat memperkenalkan alasan, sedangkan sehingga dan akibatnya dapat memperkenalkan dampak. Contoh: “Hujan turun deras sehingga debit sungai meningkat.” Hubungan yang dinyatakan harus sesuai dengan isi faktual kalimat."
+              },
+              {
+                "heading": "Menandai urutan proses",
+                "body": "Kata kemudian, setelah itu, dan selanjutnya membantu menyusun tahapan proses. Penanda urutan menunjukkan kapan kejadian berlangsung, tetapi tidak selalu berarti bahwa satu kejadian menjadi penyebab kejadian berikutnya."
+              },
+              {
+                "heading": "Membedakan urutan dan sebab",
+                "body": "Dua peristiwa yang terjadi berurutan belum tentu memiliki hubungan sebab-akibat. Penulis perlu menjelaskan mekanisme atau bukti yang mendukung hubungan tersebut, bukan hanya menggunakan kata penghubung sebab."
+              },
+              {
+                "heading": "Menjaga ketepatan penjelasan",
+                "body": "Pilih konjungsi yang sesuai dengan hubungan antargagasan. Periksa apakah alasan benar-benar menjelaskan akibat, apakah tahap proses tersusun, dan apakah istilah digunakan konsisten. Informasi yang belum pasti sebaiknya tidak ditulis sebagai kepastian."
+              }
+            ],
+            "keyTakeaways": [
+              "Karena dan sebab dapat menandai alasan.",
+              "Sehingga dan akibatnya dapat menandai dampak.",
+              "Kemudian dan setelah itu menandai urutan, bukan otomatis sebab.",
+              "Hubungan sebab-akibat perlu didukung penjelasan yang masuk akal."
+            ],
+            "questions": [
+              {
+                "id": "sebab-akibat-q1",
+                "type": "multiple-choice",
+                "prompt": "Konjungsi yang tepat untuk melengkapi kalimat “Hujan turun deras, ... beberapa jalan tergenang” adalah ...",
+                "choices": [
+                  "sehingga",
+                  "meskipun",
+                  "sebelum",
+                  "atau"
+                ],
+                "answer": "sehingga",
+                "explanation": "Sehingga menghubungkan kondisi hujan deras dengan akibat berupa jalan tergenang."
+              },
+              {
+                "id": "sebab-akibat-q2",
+                "type": "short-answer",
+                "prompt": "Kata apa dalam kalimat “Tanaman layu karena kekurangan air” yang memperkenalkan sebab?",
+                "answer": "karena",
+                "explanation": "Kata karena memperkenalkan sebab atau alasan dari suatu peristiwa."
+              },
+              {
+                "id": "sebab-akibat-q3",
+                "type": "multiple-choice",
+                "prompt": "Apa fungsi utama kata “kemudian” dalam rangkaian peristiwa?",
+                "choices": [
+                  "Menandai urutan waktu",
+                  "Menyatakan pertentangan",
+                  "Menyebutkan pilihan",
+                  "Menandai kepemilikan"
+                ],
+                "answer": "Menandai urutan waktu",
+                "explanation": "Kemudian menunjukkan bahwa suatu peristiwa berlangsung setelah peristiwa sebelumnya."
+              },
+              {
+                "id": "sebab-akibat-q4",
+                "type": "short-answer",
+                "prompt": "Apakah dua peristiwa yang terjadi berurutan selalu berarti peristiwa pertama menyebabkan peristiwa kedua? Jawab ya atau tidak.",
+                "answer": "tidak",
+                "explanation": "Urutan waktu saja belum membuktikan hubungan sebab-akibat; diperlukan penjelasan atau bukti yang mendukung."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biologi-sma",
+    "title": "Biologi",
+    "level": "SMA",
+    "description": "Mempelajari struktur sel, pewarisan informasi genetik, dan proses kehidupan.",
+    "units": [
+      {
+        "id": "sel-dan-membran",
+        "title": "Sel dan Membran",
+        "description": "Memahami organel sel dan perpindahan zat melalui membran.",
+        "lessons": [
+          {
+            "id": "struktur-dan-fungsi-sel",
+            "title": "Struktur dan Fungsi Organel Sel",
+            "estimatedMinutes": 12,
+            "sections": [
+              {
+                "heading": "Sel sebagai unit kehidupan",
+                "body": "Sel adalah unit struktural dan fungsional dasar makhluk hidup. Organisme dapat tersusun atas satu sel atau banyak sel. Pada organisme multiseluler, sel yang memiliki bentuk atau fungsi serupa dapat bekerja sama membentuk jaringan."
+              },
+              {
+                "heading": "Membran, sitoplasma, dan inti",
+                "body": "Membran sel membatasi sel dan mengatur pertukaran zat. Sitoplasma menjadi lingkungan tempat banyak reaksi berlangsung. Pada sel eukariotik, inti sel menyimpan sebagian besar DNA dan membantu mengatur aktivitas sel melalui informasi genetik."
+              },
+              {
+                "heading": "Organel penghasil energi dan protein",
+                "body": "Mitokondria menjadi tempat penting respirasi seluler yang menghasilkan ATP, pembawa energi yang digunakan dalam proses sel. Ribosom merangkai asam amino menjadi protein. Sel yang aktif membuat banyak protein dapat memiliki ribosom bebas maupun ribosom yang menempel pada retikulum endoplasma."
+              },
+              {
+                "heading": "Ciri khas sel tumbuhan",
+                "body": "Sel tumbuhan memiliki dinding sel yang membantu memberi bentuk dan dukungan. Kloroplas pada sel tumbuhan tertentu menjalankan fotosintesis. Vakuola sentral besar dapat menyimpan air dan zat terlarut serta membantu mempertahankan tekanan turgor."
+              }
+            ],
+            "keyTakeaways": [
+              "Sel merupakan unit struktural dan fungsional dasar makhluk hidup.",
+              "Membran sel mengatur pertukaran zat dengan lingkungan.",
+              "Mitokondria berperan penting dalam respirasi seluler.",
+              "Ribosom menyusun protein; kloroplas menjalankan fotosintesis pada sel tumbuhan."
+            ],
+            "questions": [
+              {
+                "id": "organel-sel-q1",
+                "type": "multiple-choice",
+                "prompt": "Organel yang menjadi tempat penting respirasi seluler dan pembentukan ATP adalah ...",
+                "choices": [
+                  "Ribosom",
+                  "Mitokondria",
+                  "Kloroplas",
+                  "Dinding sel"
+                ],
+                "answer": "Mitokondria",
+                "explanation": "Mitokondria menjalankan tahap penting respirasi seluler yang menghasilkan ATP untuk kebutuhan sel."
+              },
+              {
+                "id": "organel-sel-q2",
+                "type": "short-answer",
+                "prompt": "Organel apakah yang merangkai asam amino menjadi protein?",
+                "answer": "ribosom",
+                "explanation": "Ribosom merupakan tempat sintesis protein, yaitu perangkaian asam amino."
+              },
+              {
+                "id": "organel-sel-q3",
+                "type": "multiple-choice",
+                "prompt": "Struktur manakah yang membantu sel tumbuhan melakukan fotosintesis?",
+                "choices": [
+                  "Kloroplas",
+                  "Lisosom",
+                  "Sentriol",
+                  "Membran inti"
+                ],
+                "answer": "Kloroplas",
+                "explanation": "Kloroplas mengandung perangkat fotosintesis dan terdapat pada sel tumbuhan tertentu."
+              },
+              {
+                "id": "organel-sel-q4",
+                "type": "short-answer",
+                "prompt": "Apa nama batas sel yang mengatur pertukaran zat dengan lingkungan?",
+                "answer": "membran sel",
+                "explanation": "Membran sel membatasi sel dan mengatur perpindahan zat masuk maupun keluar."
+              }
+            ]
+          },
+          {
+            "id": "transport-membran",
+            "title": "Transport Zat Melalui Membran",
+            "estimatedMinutes": 12,
+            "sections": [
+              {
+                "heading": "Membran bersifat selektif",
+                "body": "Membran sel bersifat selektif permeabel: sebagian zat dapat melewatinya, sementara zat lain memerlukan protein pengangkut atau tidak dapat melewati membran dengan mudah. Sifat ini membantu sel menjaga kondisi internalnya."
+              },
+              {
+                "heading": "Difusi",
+                "body": "Difusi adalah perpindahan bersih partikel dari daerah berkonsentrasi lebih tinggi ke daerah berkonsentrasi lebih rendah akibat gerak acak partikel. Difusi sederhana tidak memerlukan energi ATP dari sel, meskipun kecepatannya dipengaruhi suhu, ukuran partikel, dan perbedaan konsentrasi."
+              },
+              {
+                "heading": "Osmosis",
+                "body": "Osmosis adalah perpindahan bersih air melalui membran selektif permeabel. Secara umum, air bergerak dari larutan yang lebih encer menuju larutan yang lebih pekat, jika membran memungkinkan air lewat dan zat terlarut terkait tidak dapat lewat bebas. Arah ini membantu menjelaskan perubahan volume sel."
+              },
+              {
+                "heading": "Transport aktif",
+                "body": "Transport aktif memindahkan zat melawan gradien konsentrasi atau elektrokimia dan memerlukan energi, umumnya dari ATP, serta protein membran tertentu. Contohnya pompa ion yang menjaga perbedaan konsentrasi ion di kedua sisi membran."
+              }
+            ],
+            "keyTakeaways": [
+              "Membran selektif permeabel mengatur pertukaran zat.",
+              "Difusi bersih berlangsung dari konsentrasi tinggi ke rendah tanpa ATP langsung.",
+              "Osmosis adalah perpindahan air melalui membran selektif.",
+              "Transport aktif memerlukan energi untuk memindahkan zat melawan gradien."
+            ],
+            "questions": [
+              {
+                "id": "transport-membran-q1",
+                "type": "multiple-choice",
+                "prompt": "Perpindahan bersih partikel dari konsentrasi tinggi ke rendah disebut ...",
+                "choices": [
+                  "Difusi",
+                  "Transport aktif",
+                  "Endositosis",
+                  "Fotosintesis"
+                ],
+                "answer": "Difusi",
+                "explanation": "Difusi adalah perpindahan bersih partikel mengikuti gradien konsentrasi."
+              },
+              {
+                "id": "transport-membran-q2",
+                "type": "short-answer",
+                "prompt": "Apa nama perpindahan air melalui membran selektif permeabel?",
+                "answer": "osmosis",
+                "explanation": "Osmosis merupakan perpindahan bersih air melalui membran selektif permeabel."
+              },
+              {
+                "id": "transport-membran-q3",
+                "type": "multiple-choice",
+                "prompt": "Proses manakah yang memerlukan energi untuk memindahkan zat melawan gradien konsentrasi?",
+                "choices": [
+                  "Difusi sederhana",
+                  "Osmosis",
+                  "Transport aktif",
+                  "Gerak Brown"
+                ],
+                "answer": "Transport aktif",
+                "explanation": "Transport aktif menggunakan energi dan protein membran untuk memindahkan zat melawan gradien."
+              },
+              {
+                "id": "transport-membran-q4",
+                "type": "short-answer",
+                "prompt": "Apa istilah untuk sifat membran yang hanya memungkinkan zat tertentu melintas?",
+                "answer": "selektif permeabel",
+                "explanation": "Membran selektif permeabel mengatur zat yang dapat melewati membran dan cara perpindahannya."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genetika-dasar",
+        "title": "Genetika Dasar",
+        "description": "Mengenali DNA, gen, kromosom, alel, dan pola pewarisan sederhana.",
+        "lessons": [
+          {
+            "id": "dna-gen-kromosom",
+            "title": "DNA, Gen, dan Kromosom",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "DNA menyimpan informasi",
+                "body": "DNA adalah molekul yang menyimpan informasi genetik pada organisme. Urutan basa pada DNA menjadi bagian dari instruksi biologis, termasuk instruksi untuk membuat berbagai RNA dan protein. Tidak semua bagian DNA memiliki fungsi yang sama."
+              },
+              {
+                "heading": "Gen sebagai bagian DNA",
+                "body": "Gen adalah bagian DNA yang menghasilkan produk fungsional, seperti RNA atau protein, dan dapat berperan dalam suatu sifat. Sifat organisme umumnya dipengaruhi oleh banyak gen dan lingkungan, sehingga satu gen tidak selalu menentukan satu sifat secara sederhana."
+              },
+              {
+                "heading": "Kromosom dan pengemasan DNA",
+                "body": "Kromosom adalah struktur DNA yang berasosiasi dengan protein. Pengemasan ini membantu mengatur dan memadatkan DNA di dalam sel. Pada banyak organisme, jumlah kromosom berbeda antarspesies; jumlah kromosom saja tidak menunjukkan tingkat kompleksitas organisme."
+              },
+              {
+                "heading": "Informasi genetik dan variasi",
+                "body": "Perbedaan urutan DNA dapat menghasilkan variasi genetik. Informasi genetik diwariskan melalui sel reproduksi, tetapi lingkungan dan proses perkembangan juga memengaruhi bagaimana sifat tampak. Karena itu, kemiripan keluarga tidak berarti semua sifat anak pasti sama persis dengan orang tuanya."
+              }
+            ],
+            "keyTakeaways": [
+              "DNA menyimpan informasi genetik.",
+              "Gen adalah bagian DNA yang menghasilkan produk fungsional.",
+              "Kromosom mengemas DNA bersama protein.",
+              "Sifat dapat dipengaruhi gen, interaksi gen, dan lingkungan."
+            ],
+            "questions": [
+              {
+                "id": "dna-gen-q1",
+                "type": "multiple-choice",
+                "prompt": "Molekul apakah yang menyimpan informasi genetik pada organisme?",
+                "choices": [
+                  "DNA",
+                  "Glukosa",
+                  "Air",
+                  "Selulosa"
+                ],
+                "answer": "DNA",
+                "explanation": "DNA menyimpan informasi genetik dalam urutan basa-basa penyusunnya."
+              },
+              {
+                "id": "dna-gen-q2",
+                "type": "short-answer",
+                "prompt": "Apa nama struktur yang mengemas DNA bersama protein?",
+                "answer": "kromosom",
+                "explanation": "Kromosom adalah struktur DNA yang berasosiasi dengan protein untuk mengemas materi genetik."
+              },
+              {
+                "id": "dna-gen-q3",
+                "type": "multiple-choice",
+                "prompt": "Pernyataan manakah yang paling tepat tentang sifat organisme?",
+                "choices": [
+                  "Semua sifat ditentukan oleh satu gen saja",
+                  "Sifat dapat dipengaruhi gen dan lingkungan",
+                  "Lingkungan selalu mengubah urutan DNA",
+                  "Jumlah kromosom menunjukkan kecerdasan"
+                ],
+                "answer": "Sifat dapat dipengaruhi gen dan lingkungan",
+                "explanation": "Banyak sifat dipengaruhi oleh satu atau lebih gen serta kondisi lingkungan dan perkembangan."
+              },
+              {
+                "id": "dna-gen-q4",
+                "type": "short-answer",
+                "prompt": "Apa istilah untuk bagian DNA yang menghasilkan produk fungsional?",
+                "answer": "gen",
+                "explanation": "Gen merupakan bagian DNA yang menghasilkan produk fungsional, misalnya RNA atau protein."
+              }
+            ]
+          },
+          {
+            "id": "pewarisan-sifat-sederhana",
+            "title": "Pewarisan Sifat Sederhana",
+            "estimatedMinutes": 12,
+            "sections": [
+              {
+                "heading": "Alel dan genotipe",
+                "body": "Alel adalah bentuk alternatif dari suatu gen. Kombinasi alel yang dimiliki organisme untuk gen tertentu disebut genotipe. Dalam contoh sederhana, huruf A dan a dapat digunakan untuk membedakan dua alel, dengan catatan model dominansi yang digunakan perlu dinyatakan."
+              },
+              {
+                "heading": "Fenotipe dan dominansi",
+                "body": "Fenotipe adalah sifat yang dapat diamati atau diukur, sedangkan genotipe merujuk pada susunan alel. Dalam dominansi penuh pada model sederhana, alel dominan dapat tampak pada genotipe heterozigot. Dominan tidak berarti lebih baik atau lebih umum."
+              },
+              {
+                "heading": "Persilangan monohibrid",
+                "body": "Persilangan monohibrid mempelajari pewarisan satu gen. Jika dua individu heterozigot Aa disilangkan dan alel bersegregasi secara Mendel, kombinasi keturunannya dapat ditulis AA, Aa, Aa, dan aa. Rasio genotipe yang diharapkan adalah 1:2:1, sedangkan rasio fenotipe pada dominansi penuh adalah 3:1."
+              },
+              {
+                "heading": "Peluang bukan kepastian tiap anak",
+                "body": "Rasio persilangan menyatakan peluang atau perbandingan yang diharapkan pada banyak kejadian, bukan jaminan urutan hasil pada keluarga kecil. Setiap pembuahan merupakan kejadian tersendiri, sehingga hasil aktual dapat berbeda dari rasio harapan."
+              }
+            ],
+            "keyTakeaways": [
+              "Alel adalah bentuk alternatif dari suatu gen.",
+              "Genotipe menyatakan susunan alel; fenotipe adalah sifat yang tampak.",
+              "Persilangan Aa × Aa menghasilkan rasio genotipe harapan 1:2:1.",
+              "Rasio peluang tidak menjamin hasil persis pada keluarga kecil."
+            ],
+            "questions": [
+              {
+                "id": "pewarisan-sifat-q1",
+                "type": "multiple-choice",
+                "prompt": "Apa yang dimaksud dengan genotipe?",
+                "choices": [
+                  "Sifat yang tampak saja",
+                  "Kombinasi alel yang dimiliki",
+                  "Lingkungan tempat hidup",
+                  "Jumlah sel tubuh"
+                ],
+                "answer": "Kombinasi alel yang dimiliki",
+                "explanation": "Genotipe adalah susunan atau kombinasi alel yang dimiliki organisme untuk gen tertentu."
+              },
+              {
+                "id": "pewarisan-sifat-q2",
+                "type": "short-answer",
+                "prompt": "Dalam persilangan Aa × Aa, berapa rasio genotipe harapan AA : Aa : aa?",
+                "answer": "1:2:1",
+                "explanation": "Kombinasi yang mungkin adalah AA, Aa, Aa, dan aa, sehingga rasionya 1:2:1."
+              },
+              {
+                "id": "pewarisan-sifat-q3",
+                "type": "multiple-choice",
+                "prompt": "Dalam model dominansi penuh sederhana, bagaimana alel dominan dapat tampak?",
+                "choices": [
+                  "Hanya pada genotipe aa",
+                  "Pada genotipe yang memiliki setidaknya satu alel dominan",
+                  "Hanya jika lingkungan tidak berubah",
+                  "Pada setiap genotipe tanpa pengecualian"
+                ],
+                "answer": "Pada genotipe yang memiliki setidaknya satu alel dominan",
+                "explanation": "Pada model dominansi penuh, alel dominan tampak pada homozigot dominan maupun heterozigot."
+              },
+              {
+                "id": "pewarisan-sifat-q4",
+                "type": "short-answer",
+                "prompt": "Apa istilah untuk sifat yang dapat diamati atau diukur?",
+                "answer": "fenotipe",
+                "explanation": "Fenotipe adalah karakteristik yang dapat diamati atau diukur dan dipengaruhi gen serta lingkungan."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kimia-sma",
+    "title": "Kimia",
+    "level": "SMA",
+    "description": "Memahami struktur atom, tabel periodik, dan ikatan antaratom.",
+    "units": [
+      {
+        "id": "struktur-atom",
+        "title": "Struktur Atom dan Tabel Periodik",
+        "description": "Mempelajari partikel penyusun atom dan keteraturan unsur.",
+        "lessons": [
+          {
+            "id": "partikel-atom",
+            "title": "Proton, Neutron, dan Elektron",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Partikel penyusun atom",
+                "body": "Atom tersusun atas proton dan neutron di inti serta elektron yang menempati daerah di sekitar inti. Proton bermuatan positif, elektron bermuatan negatif, dan neutron tidak bermuatan. Massa atom terutama terkonsentrasi di inti karena massa elektron jauh lebih kecil."
+              },
+              {
+                "heading": "Nomor atom dan nomor massa",
+                "body": "Nomor atom (Z) menyatakan jumlah proton dan menentukan identitas unsur. Nomor massa (A) adalah jumlah proton dan neutron pada suatu nuklida. Karena itu, jumlah neutron dapat dihitung dengan A - Z."
+              },
+              {
+                "heading": "Atom netral dan ion",
+                "body": "Atom netral memiliki jumlah proton sama dengan jumlah elektron. Jika atom melepaskan elektron, jumlah proton lebih banyak dan terbentuk ion positif (kation). Jika atom menerima elektron, terbentuk ion negatif (anion). Perubahan jumlah elektron tidak mengubah identitas unsur."
+              },
+              {
+                "heading": "Isotop",
+                "body": "Isotop adalah atom-atom dari unsur yang sama dengan jumlah proton sama, tetapi jumlah neutron berbeda. Karena nomor atomnya sama, isotop memiliki identitas unsur yang sama, meskipun nomor massanya berbeda."
+              }
+            ],
+            "keyTakeaways": [
+              "Proton positif dan neutron netral berada di inti; elektron bermuatan negatif.",
+              "Nomor atom sama dengan jumlah proton.",
+              "Nomor massa adalah jumlah proton dan neutron.",
+              "Isotop memiliki jumlah proton sama tetapi neutron berbeda."
+            ],
+            "questions": [
+              {
+                "id": "partikel-atom-q1",
+                "type": "multiple-choice",
+                "prompt": "Nomor atom suatu unsur menyatakan jumlah ...",
+                "choices": [
+                  "Neutron",
+                  "Proton",
+                  "Proton dan neutron",
+                  "Elektron dan neutron"
+                ],
+                "answer": "Proton",
+                "explanation": "Nomor atom (Z) didefinisikan sebagai jumlah proton di dalam inti."
+              },
+              {
+                "id": "partikel-atom-q2",
+                "type": "short-answer",
+                "prompt": "Atom netral memiliki 11 proton. Berapa jumlah elektronnya?",
+                "answer": "11",
+                "explanation": "Pada atom netral, jumlah elektron sama dengan jumlah proton, yaitu 11."
+              },
+              {
+                "id": "partikel-atom-q3",
+                "type": "multiple-choice",
+                "prompt": "Dua isotop dari unsur yang sama memiliki perbedaan jumlah ...",
+                "choices": [
+                  "Proton",
+                  "Neutron",
+                  "Nomor atom",
+                  "Identitas unsur"
+                ],
+                "answer": "Neutron",
+                "explanation": "Isotop memiliki jumlah proton sama, tetapi jumlah neutron dan nomor massanya berbeda."
+              },
+              {
+                "id": "partikel-atom-q4",
+                "type": "short-answer",
+                "prompt": "Atom memiliki nomor massa 23 dan nomor atom 11. Berapa jumlah neutronnya?",
+                "answer": "12",
+                "explanation": "Jumlah neutron = nomor massa - nomor atom = 23 - 11 = 12."
+              }
+            ]
+          },
+          {
+            "id": "tabel-periodik",
+            "title": "Susunan Tabel Periodik",
+            "estimatedMinutes": 10,
+            "sections": [
+              {
+                "heading": "Periode dan golongan",
+                "body": "Tabel periodik modern menyusun unsur berdasarkan kenaikan nomor atom. Baris mendatar disebut periode dan kolom tegak disebut golongan. Unsur dalam satu golongan sering memiliki kemiripan sifat kimia karena pola elektron terluarnya serupa."
+              },
+              {
+                "heading": "Elektron dan sifat unsur",
+                "body": "Elektron terluar berperan penting dalam pembentukan ikatan dan reaktivitas. Untuk unsur golongan utama, pola elektron valensi sering membantu memperkirakan kecenderungan atom melepas, menerima, atau berbagi elektron."
+              },
+              {
+                "heading": "Logam, nonlogam, dan metaloid",
+                "body": "Sebagian besar logam berada di sisi kiri dan tengah tabel, sedangkan banyak nonlogam berada di sisi kanan. Metaloid memiliki beberapa sifat peralihan. Pengelompokan ini berguna sebagai gambaran umum; sifat setiap unsur tetap perlu dilihat pada konteksnya."
+              },
+              {
+                "heading": "Menggunakan tabel sebagai alat",
+                "body": "Tabel periodik bukan sekadar daftar simbol. Dari posisi unsur, kita dapat memperoleh nomor atom, massa relatif, serta petunjuk tentang kemiripan sifat. Gunakan legenda tabel yang tersedia karena bentuk dan informasi tambahan dapat berbeda antarversi."
+              }
+            ],
+            "keyTakeaways": [
+              "Unsur pada tabel periodik disusun berdasarkan kenaikan nomor atom.",
+              "Baris disebut periode dan kolom disebut golongan.",
+              "Unsur segolongan sering memiliki kemiripan sifat kimia.",
+              "Elektron terluar membantu menjelaskan kecenderungan ikatan dan reaktivitas."
+            ],
+            "questions": [
+              {
+                "id": "tabel-periodik-q1",
+                "type": "multiple-choice",
+                "prompt": "Baris mendatar pada tabel periodik disebut ...",
+                "choices": [
+                  "Golongan",
+                  "Periode",
+                  "Isotop",
+                  "Orbit"
+                ],
+                "answer": "Periode",
+                "explanation": "Baris mendatar disebut periode, sedangkan kolom tegak disebut golongan."
+              },
+              {
+                "id": "tabel-periodik-q2",
+                "type": "short-answer",
+                "prompt": "Kolom tegak pada tabel periodik disebut apa?",
+                "answer": "golongan",
+                "explanation": "Kolom tegak pada tabel periodik disebut golongan."
+              },
+              {
+                "id": "tabel-periodik-q3",
+                "type": "multiple-choice",
+                "prompt": "Unsur-unsur dalam satu golongan sering memiliki kemiripan sifat karena ...",
+                "choices": [
+                  "Nomor massanya selalu sama",
+                  "Pola elektron terluarnya serupa",
+                  "Jumlah neutronnya sama",
+                  "Semuanya berada pada periode sama"
+                ],
+                "answer": "Pola elektron terluarnya serupa",
+                "explanation": "Elektron terluar sangat berperan dalam ikatan dan reaktivitas, sehingga pola yang serupa dapat menghasilkan kemiripan sifat."
+              },
+              {
+                "id": "tabel-periodik-q4",
+                "type": "short-answer",
+                "prompt": "Menurut materi, berdasarkan besaran apa unsur modern disusun dalam tabel periodik?",
+                "answer": "nomor atom",
+                "explanation": "Tabel periodik modern disusun berdasarkan kenaikan nomor atom."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ikatan-kimia",
+        "title": "Ikatan Kimia",
+        "description": "Menjelaskan cara atom membentuk ikatan ion dan ikatan kovalen.",
+        "lessons": [
+          {
+            "id": "ikatan-ion",
+            "title": "Ikatan Ion",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Pembentukan ion",
+                "body": "Ion terbentuk ketika atom atau gugus atom memiliki jumlah elektron tidak sama dengan jumlah proton. Atom yang melepaskan elektron menjadi kation bermuatan positif, sedangkan atom yang menerima elektron menjadi anion bermuatan negatif."
+              },
+              {
+                "heading": "Tarik-menarik muatan",
+                "body": "Ikatan ion terutama merupakan gaya tarik elektrostatik antara kation dan anion. Contoh sederhana adalah natrium klorida: natrium membentuk Na⁺ dan klorin membentuk Cl⁻, kemudian ion-ion bermuatan berlawanan tersusun dalam kisi kristal."
+              },
+              {
+                "heading": "Rumus senyawa ion",
+                "body": "Rumus senyawa ion menunjukkan perbandingan bilangan bulat paling sederhana yang menghasilkan muatan total netral. Untuk Mg²⁺ dan Cl⁻ diperlukan dua ion klorida untuk menyeimbangkan satu ion magnesium, sehingga rumusnya MgCl₂."
+              },
+              {
+                "heading": "Sifat senyawa ion",
+                "body": "Banyak senyawa ion berupa padatan kristal dengan titik leleh relatif tinggi. Senyawa ion dapat menghantarkan listrik saat ion-ionnya bergerak bebas, misalnya ketika meleleh atau larut dalam air; dalam keadaan padat, ion umumnya terkunci pada kisi."
+              }
+            ],
+            "keyTakeaways": [
+              "Kation bermuatan positif dan anion bermuatan negatif.",
+              "Ikatan ion melibatkan tarik-menarik elektrostatik antarion.",
+              "Rumus senyawa ion memiliki muatan total netral.",
+              "Ion menghantarkan listrik ketika dapat bergerak, seperti dalam lelehan atau larutan."
+            ],
+            "questions": [
+              {
+                "id": "ikatan-ion-q1",
+                "type": "multiple-choice",
+                "prompt": "Partikel yang terbentuk saat atom melepaskan elektron bermuatan ...",
+                "choices": [
+                  "Positif",
+                  "Negatif",
+                  "Netral selalu",
+                  "Tidak memiliki massa"
+                ],
+                "answer": "Positif",
+                "explanation": "Setelah melepaskan elektron bermuatan negatif, jumlah proton menjadi lebih banyak daripada elektron, sehingga ion bermuatan positif."
+              },
+              {
+                "id": "ikatan-ion-q2",
+                "type": "short-answer",
+                "prompt": "Ion apakah yang terbentuk ketika atom klorin menerima satu elektron?",
+                "answer": "Cl-",
+                "explanation": "Klorin menerima satu elektron dan menjadi anion bermuatan -1, ditulis Cl⁻."
+              },
+              {
+                "id": "ikatan-ion-q3",
+                "type": "multiple-choice",
+                "prompt": "Rumus netral yang terbentuk dari Mg²⁺ dan Cl⁻ adalah ...",
+                "choices": [
+                  "MgCl",
+                  "MgCl₂",
+                  "Mg₂Cl",
+                  "Mg₂Cl₂"
+                ],
+                "answer": "MgCl₂",
+                "explanation": "Satu Mg²⁺ memerlukan dua Cl⁻ agar jumlah muatan totalnya nol."
+              },
+              {
+                "id": "ikatan-ion-q4",
+                "type": "short-answer",
+                "prompt": "Apa jenis ikatan utama antara ion positif dan ion negatif dalam NaCl?",
+                "answer": "ikatan ion",
+                "explanation": "Tarik-menarik elektrostatik antara Na⁺ dan Cl⁻ membentuk ikatan ion."
+              }
+            ]
+          },
+          {
+            "id": "ikatan-kovalen",
+            "title": "Ikatan Kovalen",
+            "estimatedMinutes": 11,
+            "sections": [
+              {
+                "heading": "Pemakaian pasangan elektron bersama",
+                "body": "Ikatan kovalen terbentuk ketika atom-atom berbagi satu atau lebih pasangan elektron. Ikatan ini umum dijumpai di antara atom nonlogam. Berbagi elektron membantu atom mencapai susunan elektron yang lebih stabil, tetapi tidak berarti elektron selalu dibagi sama rata."
+              },
+              {
+                "heading": "Ikatan tunggal dan rangkap",
+                "body": "Satu pasangan elektron bersama membentuk ikatan tunggal, dua pasangan membentuk ikatan rangkap dua, dan tiga pasangan membentuk ikatan rangkap tiga. Contohnya H₂ memiliki satu ikatan tunggal, O₂ satu ikatan rangkap dua, dan N₂ satu ikatan rangkap tiga."
+              },
+              {
+                "heading": "Molekul dan rumus",
+                "body": "Molekul tersusun atas atom-atom yang terikat secara kovalen. Rumus H₂O menyatakan dua atom hidrogen dan satu atom oksigen dalam setiap molekul air. Rumus kimia menunjukkan jenis dan jumlah relatif atom, sedangkan struktur Lewis dapat menunjukkan pasangan elektron ikatan dan pasangan bebas."
+              },
+              {
+                "heading": "Kepolaran ikatan",
+                "body": "Jika dua atom menarik pasangan elektron dengan kekuatan berbeda, elektron dapat terbagi tidak merata dan ikatan menjadi polar. Kepolaran molekul secara keseluruhan juga bergantung pada bentuk molekul; ikatan polar dalam suatu molekul dapat saling meniadakan jika susunannya simetris."
+              }
+            ],
+            "keyTakeaways": [
+              "Ikatan kovalen melibatkan pasangan elektron yang digunakan bersama.",
+              "Jumlah pasangan bersama membedakan ikatan tunggal, rangkap dua, dan rangkap tiga.",
+              "Rumus molekul menunjukkan jenis serta jumlah atom dalam molekul.",
+              "Kepolaran molekul dipengaruhi kepolaran ikatan dan bentuk molekul."
+            ],
+            "questions": [
+              {
+                "id": "ikatan-kovalen-q1",
+                "type": "multiple-choice",
+                "prompt": "Ikatan kovalen terbentuk terutama dengan cara ...",
+                "choices": [
+                  "Berbagi pasangan elektron",
+                  "Memindahkan proton",
+                  "Menghilangkan neutron",
+                  "Menyatukan inti atom"
+                ],
+                "answer": "Berbagi pasangan elektron",
+                "explanation": "Dalam ikatan kovalen, atom-atom menggunakan satu atau lebih pasangan elektron bersama."
+              },
+              {
+                "id": "ikatan-kovalen-q2",
+                "type": "short-answer",
+                "prompt": "Berapa pasangan elektron yang digunakan bersama pada ikatan rangkap dua?",
+                "answer": "2",
+                "explanation": "Ikatan rangkap dua terdiri dari dua pasangan elektron yang digunakan bersama."
+              },
+              {
+                "id": "ikatan-kovalen-q3",
+                "type": "multiple-choice",
+                "prompt": "Apa informasi yang ditunjukkan rumus molekul H₂O?",
+                "choices": [
+                  "Dua atom hidrogen dan satu atom oksigen",
+                  "Dua atom oksigen dan satu atom hidrogen",
+                  "Dua molekul air",
+                  "Jumlah neutron pada air"
+                ],
+                "answer": "Dua atom hidrogen dan satu atom oksigen",
+                "explanation": "Angka kecil 2 pada H menunjukkan dua atom hidrogen; O tanpa angka berarti satu atom oksigen."
+              },
+              {
+                "id": "ikatan-kovalen-q4",
+                "type": "short-answer",
+                "prompt": "Ikatan kovalen yang memiliki satu pasangan elektron bersama disebut ikatan apa?",
+                "answer": "ikatan tunggal",
+                "explanation": "Satu pasangan elektron bersama membentuk ikatan kovalen tunggal."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
